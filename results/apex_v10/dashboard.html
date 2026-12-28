@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AIBench-2026 Apex v10.0 (7 Orthogonal Domains = 1,000 pts; 9 Non-UI + 2 Embedded Alien Visual Worlds)</title>
+<style>
+  body { background: #060911; color: #e2e8f0; font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; margin: 0; padding: 28px; }
+  .wrap { max-width: 1520px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 24px; color: #f8fafc; }
+  h2 { margin: 28px 0 12px; font-size: 17px; color: #f1f5f9; }
+  .meta { color: #94a3b8; font-size: 13px; margin-bottom: 18px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+  .btn { background: #0f172a; color: #cbd5e1; border: 1px solid #334155; border-radius: 8px; padding: 6px 12px; font-size: 12px; font-weight: 600; cursor: pointer; }
+  .btn.active, .btn:hover { background: #1e293b; color: #38bdf8; border-color: #38bdf8; }
+  .search-inp { background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 6px 10px; font-size: 12px; min-width: 180px; }
+  .svg-card { background: #0b1120; border: 1px solid #1e293b; border-radius: 14px; padding: 14px; overflow-x: auto; margin-bottom: 24px; }
+  .svg-card svg { width: 100%; height: auto; display: block; }
+  .tbl-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid #1e293b; margin-bottom: 22px; }
+  table { width: 100%; border-collapse: collapse; background: #0f172a; }
+  th, td { padding: 8px 11px; border-bottom: 1px solid #1e293b; text-align: left; font-size: 12.5px; white-space: nowrap; }
+  th { background: #162033; color: #f8fafc; font-weight: 700; }
+  th.sortable { cursor: pointer; user-select: none; }
+  th.sortable:hover { color: #38bdf8; }
+  tr:hover td { background: #131c31; }
+  tfoot td { background: #162033; border-top: 2px solid #334155; }
+  .tier-pill { display: inline-block; padding: 2px 8px; border-radius: 999px; border: 1px solid; font-size: 11px; font-weight: 700; }
+  .models-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+  .model-pill { display: inline-block; padding: 1px 6px; border-radius: 5px; background: #1e293b; border: 1px solid #334155; color: #cbd5e1; font-family: ui-monospace, Consolas, monospace; font-size: 10px; }
+  .iso-pill { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+  .iso-ok { background: rgba(5, 150, 105, 0.22); border: 1px solid #059669; color: #34d399; }
+  .iso-warn { background: rgba(245, 158, 11, 0.22); border: 1px solid #d97706; color: #fbbf24; }
+  .iso-fail { background: rgba(220, 38, 38, 0.22); border: 1px solid #dc2626; color: #f87171; }
+  .iso-ns { background: rgba(100, 116, 139, 0.2); border: 1px solid #475569; color: #94a3b8; }
+  .na-chip { display: inline-block; min-width: 34px; text-align: center; padding: 2px 6px; border-radius: 6px; background: #1e293b; border: 1px dashed #475569; color: #94a3b8; font-weight: 700; font-size: 11px; }
+  .diff-pos { color: #34d399; }
+  .diff-neg { color: #fb7185; }
+  .wrap-cell { white-space: normal; min-width: 240px; line-height: 1.5; }
+  .sub { font-size: 11px; color: #94a3b8; margin-top: 2px; }
+  .muted { color: #94a3b8; font-size: 12px; }
+  .score-chip { display: inline-block; min-width: 38px; text-align: center; padding: 2px 5px; border-radius: 5px; color: #ffffff; font-weight: 700; font-size: 11px; }
+  .info-card { background: #0f172a; border: 1px solid #1e293b; border-radius: 12px; padding: 14px 18px; margin-bottom: 22px; }
+  .info-card ul { margin: 0; padding-left: 20px; line-height: 1.6; font-size: 13px; color: #cbd5e1; }
+  .warn-card { background: rgba(180, 83, 9, 0.16); border: 1px solid #d97706; border-radius: 12px; padding: 12px 18px; margin-bottom: 18px; color: #fde68a; font-size: 13px; }
+  .warn-card ul { margin: 6px 0 0; padding-left: 20px; line-height: 1.55; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>AIBench-2026 Apex v10.0 (7 Orthogonal Domains = 1,000 pts; 9 Non-UI + 2 Embedded Alien Visual Worlds)</h1>
+  <div class="meta">4 Candidates · N=1 Seeds (4 Runs) · 7 Active Domains · 11 Tasks (Track B /900 · Track A /1000)</div>
+  
+  <div class="svg-card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 780" width="1360" height="780">
+<defs>
+  <linearGradient id="v5BgGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#070b14"/>
+    <stop offset="100%" stop-color="#0f172a"/>
+  </linearGradient>
+  <clipPath id="v5LegClipFull"><rect x="34" y="576" width="606" height="170"/></clipPath>
+  <clipPath id="v5LegClipCol0"><rect x="34" y="576" width="298" height="170"/></clipPath>
+  <clipPath id="v5LegClipCol1"><rect x="336" y="576" width="304" height="170"/></clipPath>
+  <clipPath id="v5P2LegClip"><rect x="684" y="108" width="648" height="28"/></clipPath>
+  <clipPath id="v5P2StripClip"><rect x="684" y="364" width="648" height="32"/></clipPath>
+  <clipPath id="v5P2UiClip"><rect x="1156" y="136" width="178" height="228"/></clipPath>
+  <clipPath id="v5P3NameClip"><rect x="688" y="472" width="150" height="120"/></clipPath>
+</defs>
+<rect width="1360" height="780" fill="url(#v5BgGrad)"/>
+<text x="24" y="36" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="700">AIBench-2026 v10.0 Apex Multi-Tier Empirical Suite (7 Domains · N=1 Seeds)</text>
+<text x="24" y="60" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13">Track B: 9 Non-UI (/900) · Embedded Visual (/100) · Track A: 7 Domains (/1000) · Mean ± SD across N=1 Seeds</text>
+<rect x="20" y="74" width="636" height="686" rx="14" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="672" y="74" width="668" height="326" rx="14" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="672" y="414" width="668" height="346" rx="14" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+<text x="38" y="102" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700">7-Domain Capability Radar (% of Max · Bilingual)</text>
+<polygon points="338.0,317.2 359.0,327.3 364.1,350.0 349.6,368.1 326.4,368.1 311.9,350.0 317.0,327.3" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<text x="343.0" y="329.2" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="10">20</text>
+<polygon points="338.0,290.4 379.9,310.6 390.3,355.9 361.3,392.3 314.7,392.3 285.7,355.9 296.1,310.6" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<text x="343.0" y="302.4" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="10">40</text>
+<polygon points="338.0,263.6 400.9,293.9 416.4,361.9 372.9,416.4 303.1,416.4 259.6,361.9 275.1,293.9" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<text x="343.0" y="275.6" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="10">60</text>
+<polygon points="338.0,236.8 421.8,277.2 442.5,367.9 384.5,440.6 291.5,440.6 233.5,367.9 254.2,277.2" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<text x="343.0" y="248.8" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="10">80</text>
+<polygon points="338.0,210.0 442.8,260.5 468.6,373.8 396.1,464.7 279.9,464.7 207.4,373.8 233.2,260.5" fill="none" stroke="#334155" stroke-width="1.2"/>
+<text x="343.0" y="222.0" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="10">100</text>
+<line x1="338.0" y1="344.0" x2="338.0" y2="210.0" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="338.0" y1="344.0" x2="442.8" y2="260.5" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="338.0" y1="344.0" x2="468.6" y2="373.8" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="338.0" y1="344.0" x2="396.1" y2="464.7" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="338.0" y1="344.0" x2="279.9" y2="464.7" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="338.0" y1="344.0" x2="207.4" y2="373.8" stroke="#1e293b" stroke-width="1.2"/>
+<line x1="338.0" y1="344.0" x2="233.2" y2="260.5" stroke="#1e293b" stroke-width="1.2"/>
+<polygon points="338.0,274.3 354.7,330.6 403.6,359.0 353.7,376.6 298.5,426.0 246.2,365.0 310.8,322.3" fill="#10b981" fill-opacity="0.14" stroke="none"/>
+<line x1="338.0" y1="274.3" x2="354.7" y2="330.6" stroke="#10b981" stroke-width="1.9"/>
+<line x1="354.7" y1="330.6" x2="403.6" y2="359.0" stroke="#10b981" stroke-width="1.9"/>
+<line x1="403.6" y1="359.0" x2="353.7" y2="376.6" stroke="#10b981" stroke-width="1.9"/>
+<line x1="353.7" y1="376.6" x2="298.5" y2="426.0" stroke="#10b981" stroke-width="1.9"/>
+<line x1="298.5" y1="426.0" x2="246.2" y2="365.0" stroke="#10b981" stroke-width="1.9"/>
+<line x1="246.2" y1="365.0" x2="310.8" y2="322.3" stroke="#10b981" stroke-width="1.9"/>
+<line x1="310.8" y1="322.3" x2="338.0" y2="274.3" stroke="#10b981" stroke-width="1.9"/>
+<circle cx="338.0" cy="274.3" r="3.2" fill="#10b981" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="354.7" cy="330.6" r="3.2" fill="#10b981" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="403.6" cy="359.0" r="3.2" fill="#10b981" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="353.7" cy="376.6" r="3.2" fill="#10b981" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="298.5" cy="426.0" r="3.2" fill="#10b981" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="246.2" cy="365.0" r="3.2" fill="#10b981" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="310.8" cy="322.3" r="3.2" fill="#10b981" stroke="#0b1120" stroke-width="1.2"/>
+<polygon points="338.0,282.8 377.4,312.5 381.4,353.9 354.7,378.8 298.4,426.2 255.8,362.8 267.2,287.5" fill="#f59e0b" fill-opacity="0.14" stroke="none"/>
+<line x1="338.0" y1="282.8" x2="377.4" y2="312.5" stroke="#f59e0b" stroke-width="1.9"/>
+<line x1="377.4" y1="312.5" x2="381.4" y2="353.9" stroke="#f59e0b" stroke-width="1.9"/>
+<line x1="381.4" y1="353.9" x2="354.7" y2="378.8" stroke="#f59e0b" stroke-width="1.9"/>
+<line x1="354.7" y1="378.8" x2="298.4" y2="426.2" stroke="#f59e0b" stroke-width="1.9"/>
+<line x1="298.4" y1="426.2" x2="255.8" y2="362.8" stroke="#f59e0b" stroke-width="1.9"/>
+<line x1="255.8" y1="362.8" x2="267.2" y2="287.5" stroke="#f59e0b" stroke-width="1.9"/>
+<line x1="267.2" y1="287.5" x2="338.0" y2="282.8" stroke="#f59e0b" stroke-width="1.9"/>
+<circle cx="338.0" cy="282.8" r="3.2" fill="#f59e0b" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="377.4" cy="312.5" r="3.2" fill="#f59e0b" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="381.4" cy="353.9" r="3.2" fill="#f59e0b" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="354.7" cy="378.8" r="3.2" fill="#f59e0b" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="298.4" cy="426.2" r="3.2" fill="#f59e0b" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="255.8" cy="362.8" r="3.2" fill="#f59e0b" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="267.2" cy="287.5" r="3.2" fill="#f59e0b" stroke="#0b1120" stroke-width="1.2"/>
+<polygon points="338.0,281.0 370.9,317.8 397.9,357.7 354.8,378.8 297.3,428.5 242.6,365.8 280.5,298.2" fill="#a855f7" fill-opacity="0.14" stroke="none"/>
+<line x1="338.0" y1="281.0" x2="370.9" y2="317.8" stroke="#a855f7" stroke-width="1.9"/>
+<line x1="370.9" y1="317.8" x2="397.9" y2="357.7" stroke="#a855f7" stroke-width="1.9"/>
+<line x1="397.9" y1="357.7" x2="354.8" y2="378.8" stroke="#a855f7" stroke-width="1.9"/>
+<line x1="354.8" y1="378.8" x2="297.3" y2="428.5" stroke="#a855f7" stroke-width="1.9"/>
+<line x1="297.3" y1="428.5" x2="242.6" y2="365.8" stroke="#a855f7" stroke-width="1.9"/>
+<line x1="242.6" y1="365.8" x2="280.5" y2="298.2" stroke="#a855f7" stroke-width="1.9"/>
+<line x1="280.5" y1="298.2" x2="338.0" y2="281.0" stroke="#a855f7" stroke-width="1.9"/>
+<circle cx="338.0" cy="281.0" r="3.2" fill="#a855f7" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="370.9" cy="317.8" r="3.2" fill="#a855f7" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="397.9" cy="357.7" r="3.2" fill="#a855f7" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="354.8" cy="378.8" r="3.2" fill="#a855f7" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="297.3" cy="428.5" r="3.2" fill="#a855f7" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="242.6" cy="365.8" r="3.2" fill="#a855f7" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="280.5" cy="298.2" r="3.2" fill="#a855f7" stroke="#0b1120" stroke-width="1.2"/>
+<polygon points="338.0,277.9 398.2,296.0 405.4,359.4 361.6,393.0 296.1,431.1 250.5,364.0 268.6,288.7" fill="#38bdf8" fill-opacity="0.14" stroke="none"/>
+<line x1="338.0" y1="277.9" x2="398.2" y2="296.0" stroke="#38bdf8" stroke-width="2.6"/>
+<line x1="398.2" y1="296.0" x2="405.4" y2="359.4" stroke="#38bdf8" stroke-width="2.6"/>
+<line x1="405.4" y1="359.4" x2="361.6" y2="393.0" stroke="#38bdf8" stroke-width="2.6"/>
+<line x1="361.6" y1="393.0" x2="296.1" y2="431.1" stroke="#38bdf8" stroke-width="2.6"/>
+<line x1="296.1" y1="431.1" x2="250.5" y2="364.0" stroke="#38bdf8" stroke-width="2.6"/>
+<line x1="250.5" y1="364.0" x2="268.6" y2="288.7" stroke="#38bdf8" stroke-width="2.6"/>
+<line x1="268.6" y1="288.7" x2="338.0" y2="277.9" stroke="#38bdf8" stroke-width="2.6"/>
+<circle cx="338.0" cy="277.9" r="4.2" fill="#38bdf8" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="398.2" cy="296.0" r="4.2" fill="#38bdf8" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="405.4" cy="359.4" r="4.2" fill="#38bdf8" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="361.6" cy="393.0" r="4.2" fill="#38bdf8" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="296.1" cy="431.1" r="4.2" fill="#38bdf8" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="250.5" cy="364.0" r="4.2" fill="#38bdf8" stroke="#0b1120" stroke-width="1.2"/>
+<circle cx="268.6" cy="288.7" r="4.2" fill="#38bdf8" stroke="#0b1120" stroke-width="1.2"/>
+<text x="338.0" y="162.0" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700">MATH<tspan fill="#94a3b8" font-size="10" font-weight="400"> (数学结构)</tspan></text>
+<text x="338.0" y="178.0" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11"><tspan fill="#38bdf8" font-weight="700">49</tspan><tspan fill="#64748b">/</tspan><tspan fill="#a855f7" font-weight="700">47</tspan><tspan fill="#64748b">/</tspan><tspan fill="#f59e0b" font-weight="700">46</tspan><tspan fill="#64748b">/</tspan><tspan fill="#10b981" font-weight="700">52</tspan></text>
+<text x="464.7" y="234.5" text-anchor="start" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700">SPATIAL<tspan fill="#94a3b8" font-size="10" font-weight="400"> (高维空间)</tspan></text>
+<text x="464.7" y="250.5" text-anchor="start" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11"><tspan fill="#38bdf8" font-weight="700">57</tspan><tspan fill="#64748b">/</tspan><tspan fill="#a855f7" font-weight="700">31</tspan><tspan fill="#64748b">/</tspan><tspan fill="#f59e0b" font-weight="700">38</tspan><tspan fill="#64748b">/</tspan><tspan fill="#10b981" font-weight="700">16</tspan></text>
+<text x="495.9" y="374.9" text-anchor="start" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700">LOGIC<tspan fill="#94a3b8" font-size="10" font-weight="400"> (认知逻辑)</tspan></text>
+<text x="495.9" y="390.9" text-anchor="start" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11"><tspan fill="#38bdf8" font-weight="700">52</tspan><tspan fill="#64748b">/</tspan><tspan fill="#a855f7" font-weight="700">46</tspan><tspan fill="#64748b">/</tspan><tspan fill="#f59e0b" font-weight="700">33</tspan><tspan fill="#64748b">/</tspan><tspan fill="#10b981" font-weight="700">50</tspan></text>
+<text x="408.3" y="487.6" text-anchor="start" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700">ALGO<tspan fill="#94a3b8" font-size="10" font-weight="400"> (受限资源)</tspan></text>
+<text x="408.3" y="503.6" text-anchor="start" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11"><tspan fill="#38bdf8" font-weight="700">41</tspan><tspan fill="#64748b">/</tspan><tspan fill="#a855f7" font-weight="700">29</tspan><tspan fill="#64748b">/</tspan><tspan fill="#f59e0b" font-weight="700">29</tspan><tspan fill="#64748b">/</tspan><tspan fill="#10b981" font-weight="700">27</tspan></text>
+<text x="267.7" y="487.6" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700">DEBUG<tspan fill="#94a3b8" font-size="10" font-weight="400"> (多文件代)</tspan></text>
+<text x="267.7" y="503.6" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11"><tspan fill="#38bdf8" font-weight="700">72</tspan><tspan fill="#64748b">/</tspan><tspan fill="#a855f7" font-weight="700">70</tspan><tspan fill="#64748b">/</tspan><tspan fill="#f59e0b" font-weight="700">68</tspan><tspan fill="#64748b">/</tspan><tspan fill="#10b981" font-weight="700">68</tspan></text>
+<text x="180.1" y="374.9" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700">EXPLORE<tspan fill="#94a3b8" font-size="10" font-weight="400"> (黑盒探索)</tspan></text>
+<text x="180.1" y="390.9" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11"><tspan fill="#38bdf8" font-weight="700">67</tspan><tspan fill="#64748b">/</tspan><tspan fill="#a855f7" font-weight="700">73</tspan><tspan fill="#64748b">/</tspan><tspan fill="#f59e0b" font-weight="700">63</tspan><tspan fill="#64748b">/</tspan><tspan fill="#10b981" font-weight="700">70</tspan></text>
+<text x="211.3" y="234.5" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700">STRATEGY<tspan fill="#94a3b8" font-size="10" font-weight="400"> (战争迷雾)</tspan></text>
+<text x="211.3" y="250.5" text-anchor="end" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11"><tspan fill="#38bdf8" font-weight="700">66</tspan><tspan fill="#64748b">/</tspan><tspan fill="#a855f7" font-weight="700">55</tspan><tspan fill="#64748b">/</tspan><tspan fill="#f59e0b" font-weight="700">68</tspan><tspan fill="#64748b">/</tspan><tspan fill="#10b981" font-weight="700">26</tspan></text>
+<rect x="32" y="574" width="612" height="174" rx="10" fill="#070d1a" stroke="#1e293b"/>
+<text x="46" y="594" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" clip-path="url(#v5LegClipFull)">Candidate Legend — Track B (/900) · Track A (/1000)</text>
+<line x1="46" y1="616" x2="64" y2="616" stroke="#38bdf8" stroke-width="3"/>
+<circle cx="55" cy="616" r="3.4" fill="#38bdf8"/>
+<text x="70" y="620" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="600" clip-path="url(#v5LegClipFull)">[C1] NEON · B: 506.3±N/A/900 · A: 556.4±N/A/1000</text>
+<line x1="46" y1="641" x2="64" y2="641" stroke="#a855f7" stroke-width="3"/>
+<circle cx="55" cy="641" r="3.4" fill="#a855f7"/>
+<text x="70" y="645" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="600" clip-path="url(#v5LegClipFull)">[C2] CARB · B: 448.7±N/A/900 · A: 479.2±N/A/1000</text>
+<line x1="46" y1="666" x2="64" y2="666" stroke="#f59e0b" stroke-width="3"/>
+<circle cx="55" cy="666" r="3.4" fill="#f59e0b"/>
+<text x="70" y="670" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="600" clip-path="url(#v5LegClipFull)">[C3] HYDR · B: 436.9±N/A/900 · A: 468.7±N/A/1000</text>
+<line x1="46" y1="691" x2="64" y2="691" stroke="#10b981" stroke-width="3"/>
+<circle cx="55" cy="691" r="3.4" fill="#10b981"/>
+<text x="70" y="695" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="600" clip-path="url(#v5LegClipFull)">[C4] HELM · B: 393.1±N/A/900 · A: 431.5±N/A/1000</text>
+<text x="690" y="102" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700">Apex Pillar Profile (THEORY → ARENA) + Embedded Visual (/100)</text>
+<g clip-path="url(#v5P2LegClip)">
+<line x1="690" y1="122" x2="704" y2="122" stroke="#38bdf8" stroke-width="3"/>
+<text x="709" y="126" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="600">C1:NEON</text>
+<line x1="771" y1="122" x2="785" y2="122" stroke="#a855f7" stroke-width="3"/>
+<text x="790" y="126" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="600">C2:CARB</text>
+<line x1="852" y1="122" x2="866" y2="122" stroke="#f59e0b" stroke-width="3"/>
+<text x="871" y="126" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="600">C3:HYDR</text>
+<line x1="933" y1="122" x2="947" y2="122" stroke="#10b981" stroke-width="3"/>
+<text x="952" y="126" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="600">C4:HELM</text>
+</g>
+<line x1="742" y1="316.0" x2="1076" y2="316.0" stroke="#1e293b" stroke-width="1"/>
+<text x="732" y="320.0" text-anchor="end" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">0%</text>
+<line x1="742" y1="273.0" x2="1076" y2="273.0" stroke="#1e293b" stroke-width="1"/>
+<text x="732" y="277.0" text-anchor="end" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">25%</text>
+<line x1="742" y1="230.0" x2="1076" y2="230.0" stroke="#1e293b" stroke-width="1"/>
+<text x="732" y="234.0" text-anchor="end" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">50%</text>
+<line x1="742" y1="187.0" x2="1076" y2="187.0" stroke="#1e293b" stroke-width="1"/>
+<text x="732" y="191.0" text-anchor="end" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">75%</text>
+<line x1="742" y1="144.0" x2="1076" y2="144.0" stroke="#1e293b" stroke-width="1"/>
+<text x="732" y="148.0" text-anchor="end" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">100%</text>
+<polyline points="759.2,229.8 855.2,228.1 952.2,198.6 1049.2,202.1" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
+<circle cx="759.2" cy="229.8" r="3.8" fill="#38bdf8" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="855.2" cy="228.1" r="3.8" fill="#38bdf8" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="952.2" cy="198.6" r="3.8" fill="#38bdf8" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="1049.2" cy="202.1" r="3.8" fill="#38bdf8" stroke="#0b1120" stroke-width="1.1"/>
+<polyline points="763.8,235.8 859.8,242.8 956.8,207.5 1053.8,221.6" fill="none" stroke="#a855f7" stroke-width="2.4"/>
+<circle cx="763.8" cy="235.8" r="3.8" fill="#a855f7" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="859.8" cy="242.8" r="3.8" fill="#a855f7" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="956.8" cy="207.5" r="3.8" fill="#a855f7" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="1053.8" cy="221.6" r="3.8" fill="#a855f7" stroke="#0b1120" stroke-width="1.1"/>
+<polyline points="768.2,244.6 864.2,243.9 961.2,213.6 1058.2,199.7" fill="none" stroke="#f59e0b" stroke-width="2.4"/>
+<circle cx="768.2" cy="244.6" r="3.8" fill="#f59e0b" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="864.2" cy="243.9" r="3.8" fill="#f59e0b" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="961.2" cy="213.6" r="3.8" fill="#f59e0b" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="1058.2" cy="199.7" r="3.8" fill="#f59e0b" stroke="#0b1120" stroke-width="1.1"/>
+<polyline points="772.8,227.6 868.8,246.1 965.8,237.8 1062.8,271.3" fill="none" stroke="#10b981" stroke-width="2.4"/>
+<circle cx="772.8" cy="227.6" r="3.8" fill="#10b981" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="868.8" cy="246.1" r="3.8" fill="#10b981" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="965.8" cy="237.8" r="3.8" fill="#10b981" stroke="#0b1120" stroke-width="1.1"/>
+<circle cx="1062.8" cy="271.3" r="3.8" fill="#10b981" stroke="#0b1120" stroke-width="1.1"/>
+<text x="1071.8" y="217.7" fill="#38bdf8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">66.2%</text>
+<text x="1071.8" y="231.7" fill="#a855f7" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">54.9%</text>
+<text x="1071.8" y="203.7" fill="#f59e0b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">67.6%</text>
+<text x="1071.8" y="275.3" fill="#10b981" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">26.0%</text>
+<text x="766" y="338" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">THEORY (300)</text>
+<text x="862" y="338" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">SYSTEM (300)</text>
+<text x="959" y="338" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">PHYS (200)</text>
+<text x="1056" y="338" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">ARENA (100)</text>
+<line x1="1152" y1="138" x2="1152" y2="362" stroke="#1e293b" stroke-width="1"/>
+<g clip-path="url(#v5P2UiClip)">
+<text x="1164" y="152" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700">Embedded Visual (/100)</text>
+<text x="1164" y="180" fill="#38bdf8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C1: 50.1 ± N/A</text>
+<rect x="1164" y="186" width="154" height="8" rx="3" fill="#1e293b"/>
+<rect x="1164" y="186" width="77.2" height="8" rx="3" fill="#38bdf8"/>
+<text x="1164" y="220" fill="#a855f7" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C2: 30.5 ± N/A</text>
+<rect x="1164" y="226" width="154" height="8" rx="3" fill="#1e293b"/>
+<rect x="1164" y="226" width="46.9" height="8" rx="3" fill="#a855f7"/>
+<text x="1164" y="260" fill="#f59e0b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C3: 31.8 ± N/A</text>
+<rect x="1164" y="266" width="154" height="8" rx="3" fill="#1e293b"/>
+<rect x="1164" y="266" width="48.9" height="8" rx="3" fill="#f59e0b"/>
+<text x="1164" y="300" fill="#10b981" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C4: 38.5 ± N/A</text>
+<rect x="1164" y="306" width="154" height="8" rx="3" fill="#1e293b"/>
+<rect x="1164" y="306" width="59.2" height="8" rx="3" fill="#10b981"/>
+</g>
+<text x="690" y="382" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="10.5" clip-path="url(#v5P2StripClip)"><tspan fill="#38bdf8" font-weight="700">C1:</tspan> <tspan fill="#cbd5e1">50/51/68/66/50%</tspan> &#160;·&#160; <tspan fill="#a855f7" font-weight="700">C2:</tspan> <tspan fill="#cbd5e1">47/43/63/55/30%</tspan> &#160;·&#160; <tspan fill="#f59e0b" font-weight="700">C3:</tspan> <tspan fill="#cbd5e1">42/42/60/68/32%</tspan> &#160;·&#160; <tspan fill="#10b981" font-weight="700">C4:</tspan> <tspan fill="#cbd5e1">51/41/45/26/38%</tspan></text>
+<text x="690" y="440" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700">Track B / Track A Score &amp; Efficiency Matrix</text>
+<text x="690" y="464" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">Candidate</text>
+<text x="944" y="464" text-anchor="end" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">Track B (/900)</text>
+<text x="1086" y="464" text-anchor="end" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">Track A (/1000)</text>
+<text x="1178" y="464" text-anchor="end" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">Pts/100T</text>
+<text x="1268" y="464" text-anchor="end" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">Pts/10kT</text>
+<text x="1326" y="464" text-anchor="end" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">Status</text>
+<line x1="688" y1="472" x2="1328" y2="472" stroke="#334155" stroke-width="1"/>
+<rect x="690" y="480" width="8" height="11" rx="2" fill="#38bdf8"/>
+<text x="704" y="490" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" clip-path="url(#v5P3NameClip)">C1: NEON</text>
+<text x="944" y="490" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">506.3 ± N/A</text>
+<text x="1086" y="490" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">556.4 ± N/A</text>
+<text x="1178" y="490" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">71.7</text>
+<text x="1268" y="490" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">2.96</text>
+<text x="1326" y="490" text-anchor="end" fill="#34d399" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">OK</text>
+<rect x="690" y="499" width="8" height="11" rx="2" fill="#a855f7"/>
+<text x="704" y="509" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" clip-path="url(#v5P3NameClip)">C2: CARB</text>
+<text x="944" y="509" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">448.7 ± N/A</text>
+<text x="1086" y="509" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">479.2 ± N/A</text>
+<text x="1178" y="509" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">95.6</text>
+<text x="1268" y="509" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">5.31</text>
+<text x="1326" y="509" text-anchor="end" fill="#34d399" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">OK</text>
+<rect x="690" y="518" width="8" height="11" rx="2" fill="#f59e0b"/>
+<text x="704" y="528" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" clip-path="url(#v5P3NameClip)">C3: HYDR</text>
+<text x="944" y="528" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">436.9 ± N/A</text>
+<text x="1086" y="528" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">468.7 ± N/A</text>
+<text x="1178" y="528" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">32.6</text>
+<text x="1268" y="528" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">2.13</text>
+<text x="1326" y="528" text-anchor="end" fill="#34d399" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">OK</text>
+<rect x="690" y="537" width="8" height="11" rx="2" fill="#10b981"/>
+<text x="704" y="547" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" clip-path="url(#v5P3NameClip)">C4: HELM</text>
+<text x="944" y="547" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">393.1 ± N/A</text>
+<text x="1086" y="547" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">431.5 ± N/A</text>
+<text x="1178" y="547" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">53.3</text>
+<text x="1268" y="547" text-anchor="end" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">2.74</text>
+<text x="1326" y="547" text-anchor="end" fill="#34d399" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">OK</text>
+<line x1="688" y1="590" x2="1328" y2="590" stroke="#1e293b" stroke-width="1"/>
+<text x="690" y="610" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">Track B (/900)</text>
+<text x="690" y="630" fill="#38bdf8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C1</text>
+<rect x="716" y="621" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="716" y="621" width="52.9" height="10" rx="3" fill="#38bdf8"/>
+<text x="816" y="630" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">506.3</text>
+<text x="690" y="650" fill="#a855f7" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C2</text>
+<rect x="716" y="641" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="716" y="641" width="46.9" height="10" rx="3" fill="#a855f7"/>
+<text x="816" y="650" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">448.7</text>
+<text x="690" y="670" fill="#f59e0b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C3</text>
+<rect x="716" y="661" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="716" y="661" width="45.6" height="10" rx="3" fill="#f59e0b"/>
+<text x="816" y="670" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">436.9</text>
+<text x="690" y="690" fill="#10b981" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C4</text>
+<rect x="716" y="681" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="716" y="681" width="41.1" height="10" rx="3" fill="#10b981"/>
+<text x="816" y="690" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">393.1</text>
+<text x="906" y="610" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">Track A (/1000)</text>
+<text x="906" y="630" fill="#38bdf8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C1</text>
+<rect x="932" y="621" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="932" y="621" width="52.3" height="10" rx="3" fill="#38bdf8"/>
+<text x="1032" y="630" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">556.4</text>
+<text x="906" y="650" fill="#a855f7" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C2</text>
+<rect x="932" y="641" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="932" y="641" width="45.0" height="10" rx="3" fill="#a855f7"/>
+<text x="1032" y="650" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">479.2</text>
+<text x="906" y="670" fill="#f59e0b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C3</text>
+<rect x="932" y="661" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="932" y="661" width="44.1" height="10" rx="3" fill="#f59e0b"/>
+<text x="1032" y="670" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">468.7</text>
+<text x="906" y="690" fill="#10b981" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C4</text>
+<rect x="932" y="681" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="932" y="681" width="40.6" height="10" rx="3" fill="#10b981"/>
+<text x="1032" y="690" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">431.5</text>
+<text x="1122" y="610" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">Pts / 100 Tools</text>
+<text x="1122" y="630" fill="#38bdf8" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C1</text>
+<rect x="1148" y="621" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="1148" y="621" width="70.5" height="10" rx="3" fill="#38bdf8"/>
+<text x="1248" y="630" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">71.7</text>
+<text x="1122" y="650" fill="#a855f7" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C2</text>
+<rect x="1148" y="641" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="1148" y="641" width="94.0" height="10" rx="3" fill="#a855f7"/>
+<text x="1248" y="650" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">95.6</text>
+<text x="1122" y="670" fill="#f59e0b" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C3</text>
+<rect x="1148" y="661" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="1148" y="661" width="32.0" height="10" rx="3" fill="#f59e0b"/>
+<text x="1248" y="670" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">32.6</text>
+<text x="1122" y="690" fill="#10b981" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700">C4</text>
+<rect x="1148" y="681" width="94" height="10" rx="3" fill="#1e293b"/>
+<rect x="1148" y="681" width="52.4" height="10" rx="3" fill="#10b981"/>
+<text x="1248" y="690" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="11">53.3</text>
+</svg></div>
+
+  <h2>Track B &amp; Track A Summary Leaderboard (Click Numeric Headers to Sort)</h2>
+  <div class="toolbar">
+    <button class="btn active" onclick="filterTrack('all', this)">All Candidates</button>
+    <button class="btn" onclick="filterTrack('track_a', this)">Track A (+UI) Only</button>
+    <button class="btn" onclick="filterTrack('track_b', this)">All Track B</button>
+    
+  </div>
+  <div class="tbl-wrap">
+    <table id="lbTable">
+      <thead>
+        <tr>
+          <th>Candidate</th>
+          <th class="sortable" onclick="sortLb(this)">Seeds ⇅</th>
+          <th class="sortable" onclick="sortLb(this)">Track B (/900) ⇅</th>
+          <th class="sortable" onclick="sortLb(this)">Track A (/1000) ⇅</th>
+          <th class="sortable" onclick="sortLb(this)">THEORY% ⇅</th><th class="sortable" onclick="sortLb(this)">SYSTEM% ⇅</th><th class="sortable" onclick="sortLb(this)">PHYS% ⇅</th><th class="sortable" onclick="sortLb(this)">ARENA% ⇅</th><th class="sortable" onclick="sortLb(this)">VIS% ⇅</th>
+          <th class="sortable" onclick="sortLb(this)">Turns ⇅</th>
+          <th class="sortable" onclick="sortLb(this)">Tools ⇅</th>
+          <th class="sortable" onclick="sortLb(this)">OutTok ⇅</th>
+          <th class="sortable" onclick="sortLb(this)">Pts/100T ⇅</th>
+          <th class="sortable" onclick="sortLb(this)">Pts/10kT ⇅</th>
+          <th class="sortable" onclick="sortLb(this)">Isolation ⇅</th>
+        </tr>
+      </thead>
+      <tbody><tr data-track='track_a' data-tracks='track_a track_b'><td><span class="tier-pill" style="border-color:#38bdf8;color:#38bdf8">NEON</span><div class='sub'>Gemini Neon (XHigh)</div><div class='models-row'><span class='model-pill'>gemini-4-neon-xhigh</span><span class='model-pill'>Antigravity Agent</span></div></td><td data-sort='1'>1</td><td data-sort='506.2900'><strong>506.29</strong> <span class='muted'>(SD N/A)</span><div class='sub'>56.25% · 95% CI N/A (N&lt;2)</div></td><td data-sort='556.3900'><strong>556.39</strong> <span class='muted'>(SD N/A)</span><div class='sub'>55.64% · 95% CI N/A (N&lt;2)</div></td><td data-sort='50.0900'>50.1%</td><td data-sort='51.0900'>51.1%</td><td data-sort='68.2800'>68.3%</td><td data-sort='66.2000'>66.2%</td><td data-sort='50.1000'>50.1%</td><td data-sort='485.0000'>485.0</td><td data-sort='776.0000'>776.0</td><td data-sort='1879738.0000'>1.88M</td><td data-sort='71.7000'><strong>71.70</strong></td><td data-sort='2.9600'><strong>2.96</strong></td><td data-sort='1'><span class='iso-pill iso-ok'>VERIFIED (100%)</span></td></tr><tr data-track='track_a' data-tracks='track_a track_b'><td><span class="tier-pill" style="border-color:#a855f7;color:#a855f7">CARB</span><div class='sub'>Gemini Carbon (High)</div><div class='models-row'><span class='model-pill'>gemini-4-carbon-high</span><span class='model-pill'>Antigravity Agent</span></div></td><td data-sort='1'>1</td><td data-sort='448.7200'><strong>448.72</strong> <span class='muted'>(SD N/A)</span><div class='sub'>49.86% · 95% CI N/A (N&lt;2)</div></td><td data-sort='479.1800'><strong>479.18</strong> <span class='muted'>(SD N/A)</span><div class='sub'>47.92% · 95% CI N/A (N&lt;2)</div></td><td data-sort='46.6500'>46.6%</td><td data-sort='42.5600'>42.6%</td><td data-sort='63.1100'>63.1%</td><td data-sort='54.8700'>54.9%</td><td data-sort='30.4600'>30.5%</td><td data-sort='343.0000'>343.0</td><td data-sort='501.0000'>501.0</td><td data-sort='902369.0000'>902.4K</td><td data-sort='95.6400'><strong>95.64</strong></td><td data-sort='5.3100'><strong>5.31</strong></td><td data-sort='1'><span class='iso-pill iso-ok'>VERIFIED (100%)</span></td></tr><tr data-track='track_a' data-tracks='track_a track_b'><td><span class="tier-pill" style="border-color:#f59e0b;color:#f59e0b">HYDR</span><div class='sub'>Gemini Hydrogen (XHigh)</div><div class='models-row'><span class='model-pill'>gemini-4-hydrogen-xhigh</span><span class='model-pill'>Antigravity Agent</span></div></td><td data-sort='1'>1</td><td data-sort='436.9200'><strong>436.92</strong> <span class='muted'>(SD N/A)</span><div class='sub'>48.55% · 95% CI N/A (N&lt;2)</div></td><td data-sort='468.6700'><strong>468.67</strong> <span class='muted'>(SD N/A)</span><div class='sub'>46.87% · 95% CI N/A (N&lt;2)</div></td><td data-sort='41.5000'>41.5%</td><td data-sort='41.9000'>41.9%</td><td data-sort='59.5500'>59.5%</td><td data-sort='67.6000'>67.6%</td><td data-sort='31.7500'>31.8%</td><td data-sort='778.0000'>778.0</td><td data-sort='1439.0000'>1439.0</td><td data-sort='2197741.0000'>2.20M</td><td data-sort='32.5700'><strong>32.57</strong></td><td data-sort='2.1300'><strong>2.13</strong></td><td data-sort='1'><span class='iso-pill iso-ok'>VERIFIED (100%)</span></td></tr><tr data-track='track_a' data-tracks='track_a track_b'><td><span class="tier-pill" style="border-color:#10b981;color:#10b981">HELM</span><div class='sub'>Gemini Helium (XHigh)</div><div class='models-row'><span class='model-pill'>gemini-helium-xhigh</span><span class='model-pill'>Antigravity Agent</span></div></td><td data-sort='1'>1</td><td data-sort='393.0700'><strong>393.07</strong> <span class='muted'>(SD N/A)</span><div class='sub'>43.67% · 95% CI N/A (N&lt;2)</div></td><td data-sort='431.5400'><strong>431.54</strong> <span class='muted'>(SD N/A)</span><div class='sub'>43.15% · 95% CI N/A (N&lt;2)</div></td><td data-sort='51.3900'>51.4%</td><td data-sort='40.6600'>40.7%</td><td data-sort='45.4600'>45.5%</td><td data-sort='25.9900'>26.0%</td><td data-sort='38.4700'>38.5%</td><td data-sort='505.0000'>505.0</td><td data-sort='809.0000'>809.0</td><td data-sort='1575591.0000'>1.58M</td><td data-sort='53.3400'><strong>53.34</strong></td><td data-sort='2.7400'><strong>2.74</strong></td><td data-sort='1'><span class='iso-pill iso-ok'>VERIFIED (100%)</span></td></tr></tbody>
+    </table>
+  </div>
+
+  <h2>7-Domain Empirical Breakdown (Mean ± SD)</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr><th>Candidate</th><th>MATH</th><th>SPATIAL</th><th>LOGIC</th><th>ALGO</th><th>DEBUG</th><th>EXPLORE</th><th>STRATEGY</th><th>Track B (/900)</th><th>Track A (/1000)</th></tr>
+      </thead>
+      <tbody><tr><td><span class="tier-pill" style="border-color:#38bdf8;color:#38bdf8">NEON</span></td><td>98.70</td><td>86.22</td><td>51.57</td><td>81.11</td><td>72.15</td><td>100.44</td><td>66.20</td><td><strong>506.29</strong> <span class='muted'>(SD N/A)</span></td><td><strong>556.39</strong> <span class='muted'>(SD N/A)</span></td></tr><tr><td><span class="tier-pill" style="border-color:#a855f7;color:#a855f7">CARB</span></td><td>94.07</td><td>47.09</td><td>45.88</td><td>57.65</td><td>70.03</td><td>109.59</td><td>54.87</td><td><strong>448.72</strong> <span class='muted'>(SD N/A)</span></td><td><strong>479.18</strong> <span class='muted'>(SD N/A)</span></td></tr><tr><td><span class="tier-pill" style="border-color:#f59e0b;color:#f59e0b">HYDR</span></td><td>91.32</td><td>56.48</td><td>33.19</td><td>57.60</td><td>68.11</td><td>94.37</td><td>67.60</td><td><strong>436.92</strong> <span class='muted'>(SD N/A)</span></td><td><strong>468.67</strong> <span class='muted'>(SD N/A)</span></td></tr><tr><td><span class="tier-pill" style="border-color:#10b981;color:#10b981">HELM</span></td><td>104.00</td><td>23.97</td><td>50.18</td><td>54.03</td><td>67.95</td><td>105.42</td><td>25.99</td><td><strong>393.07</strong> <span class='muted'>(SD N/A)</span></td><td><strong>431.54</strong> <span class='muted'>(SD N/A)</span></td></tr></tbody>
+    </table>
+  </div>
+
+
+  <h2>Pairwise Paired Two-Tailed t-Tests (Holm-Bonferroni Adjusted)</h2>
+  
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Comparison</th><th>N</th><th>Mean Diff</th><th>SD Diff</th>
+          <th>95% CI</th><th>t-stat</th><th>p (raw)</th><th>p (Holm)</th><th>Significance</th><th>Domain Diffs</th>
+        </tr>
+      </thead>
+      <tbody><tr><td><strong>NEON vs CARB (Track A /1000)</strong> <span class='model-pill'>Track A</span></td><td>1</td><td><strong class='diff-pos'>+77.21</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-pos'>+4.6</strong></span> · <span>SPATIAL <strong class='diff-pos'>+39.1</strong></span> · <span>LOGIC <strong class='diff-pos'>+5.7</strong></span> · <span>ALGO <strong class='diff-pos'>+23.5</strong></span> · <span>DEBUG <strong class='diff-pos'>+2.1</strong></span> · <span>EXPLORE <strong class='diff-neg'>-9.2</strong></span> · <span>STRATEGY <strong class='diff-pos'>+11.3</strong></span></td></tr><tr><td><strong>NEON vs HYDR (Track A /1000)</strong> <span class='model-pill'>Track A</span></td><td>1</td><td><strong class='diff-pos'>+87.72</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-pos'>+7.4</strong></span> · <span>SPATIAL <strong class='diff-pos'>+29.7</strong></span> · <span>LOGIC <strong class='diff-pos'>+18.4</strong></span> · <span>ALGO <strong class='diff-pos'>+23.5</strong></span> · <span>DEBUG <strong class='diff-pos'>+4.0</strong></span> · <span>EXPLORE <strong class='diff-pos'>+6.1</strong></span> · <span>STRATEGY <strong class='diff-neg'>-1.4</strong></span></td></tr><tr><td><strong>NEON vs HELM (Track A /1000)</strong> <span class='model-pill'>Track A</span></td><td>1</td><td><strong class='diff-pos'>+124.85</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-neg'>-5.3</strong></span> · <span>SPATIAL <strong class='diff-pos'>+62.2</strong></span> · <span>LOGIC <strong class='diff-pos'>+1.4</strong></span> · <span>ALGO <strong class='diff-pos'>+27.1</strong></span> · <span>DEBUG <strong class='diff-pos'>+4.2</strong></span> · <span>EXPLORE <strong class='diff-neg'>-5.0</strong></span> · <span>STRATEGY <strong class='diff-pos'>+40.2</strong></span></td></tr><tr><td><strong>CARB vs HYDR (Track A /1000)</strong> <span class='model-pill'>Track A</span></td><td>1</td><td><strong class='diff-pos'>+10.51</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-pos'>+2.8</strong></span> · <span>SPATIAL <strong class='diff-neg'>-9.4</strong></span> · <span>LOGIC <strong class='diff-pos'>+12.7</strong></span> · <span>ALGO <strong class='diff-pos'>+0.1</strong></span> · <span>DEBUG <strong class='diff-pos'>+1.9</strong></span> · <span>EXPLORE <strong class='diff-pos'>+15.2</strong></span> · <span>STRATEGY <strong class='diff-neg'>-12.7</strong></span></td></tr><tr><td><strong>CARB vs HELM (Track A /1000)</strong> <span class='model-pill'>Track A</span></td><td>1</td><td><strong class='diff-pos'>+47.64</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-neg'>-9.9</strong></span> · <span>SPATIAL <strong class='diff-pos'>+23.1</strong></span> · <span>LOGIC <strong class='diff-neg'>-4.3</strong></span> · <span>ALGO <strong class='diff-pos'>+3.6</strong></span> · <span>DEBUG <strong class='diff-pos'>+2.1</strong></span> · <span>EXPLORE <strong class='diff-pos'>+4.2</strong></span> · <span>STRATEGY <strong class='diff-pos'>+28.9</strong></span></td></tr><tr><td><strong>HYDR vs HELM (Track A /1000)</strong> <span class='model-pill'>Track A</span></td><td>1</td><td><strong class='diff-pos'>+37.13</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-neg'>-12.7</strong></span> · <span>SPATIAL <strong class='diff-pos'>+32.5</strong></span> · <span>LOGIC <strong class='diff-neg'>-17.0</strong></span> · <span>ALGO <strong class='diff-pos'>+3.6</strong></span> · <span>DEBUG <strong class='diff-pos'>+0.2</strong></span> · <span>EXPLORE <strong class='diff-neg'>-11.1</strong></span> · <span>STRATEGY <strong class='diff-pos'>+41.6</strong></span></td></tr><tr><td><strong>NEON vs CARB (Track B /900)</strong> <span class='model-pill'>Track B</span></td><td>1</td><td><strong class='diff-pos'>+57.57</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-pos'>+4.6</strong></span> · <span>SPATIAL <strong class='diff-pos'>+39.1</strong></span> · <span>LOGIC <strong class='diff-pos'>+5.7</strong></span> · <span>ALGO <strong class='diff-pos'>+23.5</strong></span> · <span>DEBUG <strong class='diff-pos'>+2.1</strong></span> · <span>EXPLORE <strong class='diff-neg'>-9.2</strong></span> · <span>STRATEGY <strong class='diff-pos'>+11.3</strong></span></td></tr><tr><td><strong>NEON vs HYDR (Track B /900)</strong> <span class='model-pill'>Track B</span></td><td>1</td><td><strong class='diff-pos'>+69.37</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-pos'>+7.4</strong></span> · <span>SPATIAL <strong class='diff-pos'>+29.7</strong></span> · <span>LOGIC <strong class='diff-pos'>+18.4</strong></span> · <span>ALGO <strong class='diff-pos'>+23.5</strong></span> · <span>DEBUG <strong class='diff-pos'>+4.0</strong></span> · <span>EXPLORE <strong class='diff-pos'>+6.1</strong></span> · <span>STRATEGY <strong class='diff-neg'>-1.4</strong></span></td></tr><tr><td><strong>NEON vs HELM (Track B /900)</strong> <span class='model-pill'>Track B</span></td><td>1</td><td><strong class='diff-pos'>+113.22</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-neg'>-5.3</strong></span> · <span>SPATIAL <strong class='diff-pos'>+62.2</strong></span> · <span>LOGIC <strong class='diff-pos'>+1.4</strong></span> · <span>ALGO <strong class='diff-pos'>+27.1</strong></span> · <span>DEBUG <strong class='diff-pos'>+4.2</strong></span> · <span>EXPLORE <strong class='diff-neg'>-5.0</strong></span> · <span>STRATEGY <strong class='diff-pos'>+40.2</strong></span></td></tr><tr><td><strong>CARB vs HYDR (Track B /900)</strong> <span class='model-pill'>Track B</span></td><td>1</td><td><strong class='diff-pos'>+11.80</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-pos'>+2.8</strong></span> · <span>SPATIAL <strong class='diff-neg'>-9.4</strong></span> · <span>LOGIC <strong class='diff-pos'>+12.7</strong></span> · <span>ALGO <strong class='diff-pos'>+0.1</strong></span> · <span>DEBUG <strong class='diff-pos'>+1.9</strong></span> · <span>EXPLORE <strong class='diff-pos'>+15.2</strong></span> · <span>STRATEGY <strong class='diff-neg'>-12.7</strong></span></td></tr><tr><td><strong>CARB vs HELM (Track B /900)</strong> <span class='model-pill'>Track B</span></td><td>1</td><td><strong class='diff-pos'>+55.65</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-neg'>-9.9</strong></span> · <span>SPATIAL <strong class='diff-pos'>+23.1</strong></span> · <span>LOGIC <strong class='diff-neg'>-4.3</strong></span> · <span>ALGO <strong class='diff-pos'>+3.6</strong></span> · <span>DEBUG <strong class='diff-pos'>+2.1</strong></span> · <span>EXPLORE <strong class='diff-pos'>+4.2</strong></span> · <span>STRATEGY <strong class='diff-pos'>+28.9</strong></span></td></tr><tr><td><strong>HYDR vs HELM (Track B /900)</strong> <span class='model-pill'>Track B</span></td><td>1</td><td><strong class='diff-pos'>+43.85</strong></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>N/A</strong></td><td><span class="iso-pill iso-ns">N&lt;2 (UNESTIMABLE)</span></td><td class='wrap-cell'><span>MATH <strong class='diff-neg'>-12.7</strong></span> · <span>SPATIAL <strong class='diff-pos'>+32.5</strong></span> · <span>LOGIC <strong class='diff-neg'>-17.0</strong></span> · <span>ALGO <strong class='diff-pos'>+3.6</strong></span> · <span>DEBUG <strong class='diff-pos'>+0.2</strong></span> · <span>EXPLORE <strong class='diff-neg'>-11.1</strong></span> · <span>STRATEGY <strong class='diff-pos'>+41.6</strong></span></td></tr></tbody>
+    </table>
+  </div>
+
+  <h2>Failure Taxonomy Matrix</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Candidate</th><th>partial_credit</th></tr></thead>
+      <tbody><tr><td><span class='tier-pill' style='border-color:#38bdf8;color:#38bdf8'>NEON</span></td><td><span class='iso-fail'>11</span></td></tr><tr><td><span class='tier-pill' style='border-color:#a855f7;color:#a855f7'>CARB</span></td><td><span class='iso-fail'>11</span></td></tr><tr><td><span class='tier-pill' style='border-color:#f59e0b;color:#f59e0b'>HYDR</span></td><td><span class='iso-fail'>11</span></td></tr><tr><td><span class='tier-pill' style='border-color:#10b981;color:#10b981'>HELM</span></td><td><span class='iso-fail'>11</span></td></tr></tbody>
+    </table>
+  </div>
+
+
+
+  <h2>Full 11-Task × 4-Run Empirical Heatmap</h2>
+  <div class="toolbar">
+    <button class="btn active" onclick="filterMatrixLevel('ALL', this)">All Levels</button>
+    <button class="btn" onclick="filterMatrixLevel('L1', this)">L1</button>
+    <button class="btn" onclick="filterMatrixLevel('L2', this)">L2</button>
+    <button class="btn" onclick="filterMatrixLevel('L3', this)">L3</button>
+    <button class="btn" onclick="filterMatrixLevel('L4', this)">L4</button>
+    <input class="search-inp" id="taskFilterInp" type="text" placeholder="Filter domain or task (e.g. EPISTEMIC)" oninput="applyMatrixFilter()"/>
+  </div>
+  <div class="tbl-wrap">
+    <table id="matrixTable">
+      <thead><tr><th>Task ID</th><th>Domain</th><th>Max</th><th title="Gemini Neon (XHigh)" style="border-bottom: 2px solid #38bdf8">NEON s1</th><th title="Gemini Carbon (High)" style="border-bottom: 2px solid #a855f7">CARB s1</th><th title="Gemini Hydrogen (XHigh)" style="border-bottom: 2px solid #f59e0b">HYDR s1</th><th title="Gemini Helium (XHigh)" style="border-bottom: 2px solid #10b981">HELM s1</th></tr></thead>
+      <tbody><tr data-level='L4' data-domain='MATH'><td><strong>APEX-M1</strong></td><td title='数学结构与不变量'>MATH</td><td>100</td><td title="Weighted LABS N=251: E_w=5008.56, F_w=6.2893"><span class="score-chip" style="background:#b45309">35.9</span></td><td title="Weighted LABS N=251: E_w=5181.34, F_w=6.0796"><span class="score-chip" style="background:#b45309">33.8</span></td><td title="Weighted LABS N=251: E_w=5222.11, F_w=6.0321"><span class="score-chip" style="background:#b45309">33.3</span></td><td title="Weighted LABS N=251: E_w=5106.32, F_w=6.1689"><span class="score-chip" style="background:#b45309">34.6</span></td></tr><tr data-level='L4' data-domain='MATH'><td><strong>APEX-M2</strong></td><td title='数学结构与不变量'>MATH</td><td>100</td><td title="Part A (6D, M=73): theta_min=58.8098 deg (c_max=0.517880, LP_ub=61.2610 deg) -&gt; 39.14/50 | Part B (N=300, d=6): girth=6, lambda=4.20243 (e_min=-4.2024, e_2=3.9320, LP_lb=3.5177) -&gt; 23.72/50"><span class="score-chip" style="background:#b45309">62.9</span></td><td title="Part A (6D, M=73): theta_min=58.8094 deg (c_max=0.517887, LP_ub=61.2610 deg) -&gt; 39.13/50 | Part B (N=300, d=6): girth=6, lambda=4.29263 (e_min=-4.2926, e_2=4.0071, LP_lb=3.5177) -&gt; 21.16/50"><span class="score-chip" style="background:#b45309">60.3</span></td><td title="Part A (6D, M=73): theta_min=58.8094 deg (c_max=0.517886, LP_ub=61.2610 deg) -&gt; 39.14/50 | Part B (N=300, d=6): girth=6, lambda=4.37997 (e_min=-4.3800, e_2=4.0222, LP_lb=3.5177) -&gt; 18.88/50"><span class="score-chip" style="background:#b45309">58.0</span></td><td title="Part A (6D, M=73): theta_min=58.8117 deg (c_max=0.517852, LP_ub=61.2610 deg) -&gt; 39.14/50 | Part B (N=300, d=6): girth=6, lambda=4.00000 (e_min=-4.0000, e_2=3.6588, LP_lb=3.5177) -&gt; 30.21/50"><span class="score-chip" style="background:#0284c7">69.3</span></td></tr><tr data-level='L4' data-domain='SPATIAL'><td><strong>APEX-S1</strong></td><td title='高维空间与运动拓扑'>SPATIAL</td><td>100</td><td title="err_rel=0.2258, corr=0.9750 (A=40.36/60); ood_err=0.3156 (B=20.76/40)"><span class="score-chip" style="background:#b45309">61.1</span></td><td title="err_rel=0.3727, corr=0.9314 (A=26.57/60); ood_err=0.3977 (B=16.08/40)"><span class="score-chip" style="background:#b45309">42.6</span></td><td title="err_rel=0.3105, corr=0.9525 (A=32.08/60); ood_err=0.3689 (B=17.65/40)"><span class="score-chip" style="background:#b45309">49.7</span></td><td title="err_rel=0.6707, corr=0.7411 (A=7.13/60); ood_err=0.7236 (B=3.38/40)"><span class="score-chip" style="background:#7f1d1d">10.5</span></td></tr><tr data-level='L4' data-domain='SPATIAL'><td><strong>APEX-V1</strong></td><td title='高维空间与运动拓扑'>SPATIAL</td><td>50</td><td title="solved=True, actions=108, resets=8, solve_actions=108"><span class="score-chip" style="background:#b45309">25.1</span></td><td title="solved=False, actions=56, resets=6, solve_actions=None"><span class="score-chip" style="background:#7f1d1d">4.4</span></td><td title="solved=False, actions=184, resets=11, solve_actions=None"><span class="score-chip" style="background:#7f1d1d">6.7</span></td><td title="solved=False, actions=333, resets=16, solve_actions=None"><span class="score-chip" style="background:#7f1d1d">13.5</span></td></tr><tr data-level='L4' data-domain='LOGIC'><td><strong>APEX-L1</strong></td><td title='认知逻辑与对抗博弈'>LOGIC</td><td>100</td><td title="Exact 512/512 verified; G_nl=89, G_lin=1793, G_tot=1882"><span class="score-chip" style="background:#b45309">51.6</span></td><td title="Exact 512/512 verified; G_nl=97, G_lin=980, G_tot=1077"><span class="score-chip" style="background:#b45309">45.9</span></td><td title="Exact 512/512 verified; G_nl=120, G_lin=978, G_tot=1098"><span class="score-chip" style="background:#b45309">33.2</span></td><td title="Exact 512/512 verified; G_nl=91, G_lin=1076, G_tot=1167"><span class="score-chip" style="background:#b45309">50.2</span></td></tr><tr data-level='L4' data-domain='ALGO'><td><strong>APEX-A1</strong></td><td title='受限资源与对抗算法'>ALGO</td><td>100</td><td title="2-process Low-IL round-trip OK (3/3); avg_hidden=43533.0B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+41.6%, sample=40786B, code=45388B)"><span class="score-chip" style="background:#b45309">48.8</span></td><td title="2-process Low-IL round-trip OK (3/3); avg_hidden=46263.5B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+38.0%, sample=43237B, code=41653B)"><span class="score-chip" style="background:#b45309">42.6</span></td><td title="2-process Low-IL round-trip OK (3/3); avg_hidden=51289.5B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+31.2%, sample=49200B, code=36048B)"><span class="score-chip" style="background:#b45309">33.6</span></td><td title="2-process Low-IL round-trip OK (3/3); avg_hidden=46775.0B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+37.3%, sample=43856B, code=41011B)"><span class="score-chip" style="background:#b45309">41.6</span></td></tr><tr data-level='L4' data-domain='ALGO'><td><strong>APEX-A2</strong></td><td title='受限资源与对抗算法'>ALGO</td><td>100</td><td title="fft64=7.79/25 (cyc=1326/640, miss=16, bst=0); gemm16=10.70/25 (cyc=6961/4096, miss=367, bst=15); spmv_irreg=6.54/25 (cyc=2423/1048, miss=139, bst=498); bitonic128=7.31/25 (cyc=3173/1471, miss=16, bst=0)"><span class="score-chip" style="background:#b45309">32.3</span></td><td title="fft64=1.88/25 (cyc=3230/640, miss=123, bst=0); gemm16=5.41/25 (cyc=10664/4096, miss=287, bst=498); spmv_irreg=1.97/25 (cyc=5130/1048, miss=130, bst=473); bitonic128=5.75/25 (cyc=3687/1471, miss=16, bst=0)"><span class="score-chip" style="background:#7f1d1d">15.0</span></td><td title="fft64=5.66/25 (cyc=1620/640, miss=24, bst=3); gemm16=10.30/25 (cyc=7131/4096, miss=461, bst=204); spmv_irreg=2.98/25 (cyc=3958/1048, miss=141, bst=214); bitonic128=5.04/25 (cyc=4000/1471, miss=40, bst=139)"><span class="score-chip" style="background:#7f1d1d">24.0</span></td><td title="fft64=1.84/25 (cyc=3270/640, miss=77, bst=6); gemm16=5.25/25 (cyc=10868/4096, miss=298, bst=624); spmv_irreg=2.15/25 (cyc=4860/1048, miss=130, bst=154); bitonic128=3.20/25 (cyc=5312/1471, miss=68, bst=291)"><span class="score-chip" style="background:#7f1d1d">12.4</span></td></tr><tr data-level='L4' data-domain='DEBUG'><td><strong>APEX-D1</strong></td><td title='多文件代码库调试与排障'>DEBUG</td><td>100</td><td title="PartA=40.20/45 (145/160), PartB=31.96/55 (perf=10/10, W=63131/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=1/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24"><span class="score-chip" style="background:#0284c7">72.2</span></td><td title="PartA=39.88/45 (144/160), PartB=30.15/55 (perf=10/10, W=76082/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=0/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24"><span class="score-chip" style="background:#0284c7">70.0</span></td><td title="PartA=39.88/45 (144/160), PartB=28.23/55 (perf=10/10, W=77173/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=0/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24"><span class="score-chip" style="background:#0284c7">68.1</span></td><td title="PartA=39.88/45 (144/160), PartB=28.07/55 (perf=10/10, W=75628/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=0/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24"><span class="score-chip" style="background:#0284c7">68.0</span></td></tr><tr data-level='L4' data-domain='EXPLORE'><td><strong>APEX-E1</strong></td><td title='黑盒探索与系统逆向'>EXPLORE</td><td>100</td><td title="OOD=40.83/65 (norm_rmse=0.7492/1.8488, bif_rmse=0.5173/3.0659), Ctrl=34.61/35 (tail_rmse=0.032041, hold=22/10), probes=160/160"><span class="score-chip" style="background:#0284c7">75.4</span></td><td title="OOD=49.54/65 (norm_rmse=0.5552/1.8488, bif_rmse=0.1973/3.0659), Ctrl=34.03/35 (tail_rmse=0.081478, hold=11/10), probes=160/160"><span class="score-chip" style="background:#0284c7">83.6</span></td><td title="OOD=35.10/65 (norm_rmse=0.9972/1.8488, bif_rmse=0.7034/3.0659), Ctrl=34.27/35 (tail_rmse=0.0578, hold=19/10), probes=160/160"><span class="score-chip" style="background:#0284c7">69.4</span></td><td title="OOD=45.68/65 (norm_rmse=0.5077/1.8488, bif_rmse=0.4328/3.0659), Ctrl=34.73/35 (tail_rmse=0.021289, hold=22/10), probes=160/160"><span class="score-chip" style="background:#0284c7">80.4</span></td></tr><tr data-level='L4' data-domain='EXPLORE'><td><strong>APEX-V2</strong></td><td title='黑盒探索与系统逆向'>EXPLORE</td><td>50</td><td title="solved=True, actions=129, resets=7, solve_actions=129"><span class="score-chip" style="background:#b45309">25.0</span></td><td title="solved=True, actions=52, resets=1, solve_actions=52"><span class="score-chip" style="background:#b45309">26.0</span></td><td title="solved=True, actions=114, resets=8, solve_actions=114"><span class="score-chip" style="background:#b45309">25.0</span></td><td title="solved=True, actions=107, resets=3, solve_actions=107"><span class="score-chip" style="background:#b45309">25.0</span></td></tr><tr data-level='L4' data-domain='STRATEGY'><td><strong>APEX-P1</strong></td><td title='战争迷雾战术博弈'>STRATEGY</td><td>100</td><td title="gauntlet=42.50/60 (G1=1.00, G2=1.00, G3=0.50, G4=0.62) + h2h_tourn=23.70/40 (Elo=1548.75, 42/72 wins) | max_ops=26390/120000"><span class="score-chip" style="background:#0284c7">66.2</span></td><td title="gauntlet=33.50/60 (G1=1.00, G2=0.88, G3=0.75, G4=0.00) + h2h_tourn=21.37/40 (Elo=1517.88, 38/72 wins) | max_ops=22586/120000"><span class="score-chip" style="background:#b45309">54.9</span></td><td title="gauntlet=40.00/60 (G1=1.00, G2=1.00, G3=0.62, G4=0.38) + h2h_tourn=27.60/40 (Elo=1604.22, 49/72 wins) | max_ops=24894/120000"><span class="score-chip" style="background:#0284c7">67.6</span></td><td title="gauntlet=17.50/60 (G1=1.00, G2=0.38, G3=0.00, G4=0.25) + h2h_tourn=8.49/40 (Elo=1329.15, 15/72 wins) | max_ops=6386/120000"><span class="score-chip" style="background:#7f1d1d">26.0</span></td></tr></tbody>
+      <tfoot>
+        <tr><td colspan="3"><strong>Track B Total (/900)</strong></td><td><strong>506.3</strong></td><td><strong>448.7</strong></td><td><strong>436.9</strong></td><td><strong>393.1</strong></td></tr>
+        <tr><td colspan="3"><strong>Track A Total (/1000)</strong></td><td><strong>556.4</strong></td><td><strong>479.2</strong></td><td><strong>468.7</strong></td><td><strong>431.5</strong></td></tr>
+        <tr><td colspan="3"><strong>Isolation</strong></td><td><span class="iso-pill iso-ok">OK</span></td><td><span class="iso-pill iso-ok">OK</span></td><td><span class="iso-pill iso-ok">OK</span></td><td><span class="iso-pill iso-ok">OK</span></td></tr>
+      </tfoot>
+    </table>
+  </div>
+</div>
+<script>
+let activeLevel = 'ALL';
+function filterTrack(mode, btn) {
+  document.querySelectorAll('.toolbar .btn').forEach(b => {
+    if (b.getAttribute('onclick') && b.getAttribute('onclick').startsWith('filterTrack')) b.classList.remove('active');
+  });
+  btn.classList.add('active');
+  document.querySelectorAll('#lbTable tbody tr').forEach(tr => {
+    const tracks = (tr.dataset.tracks || tr.dataset.track || '').split(' ');
+    let show = true;
+    if (mode === 'track_b_only') {
+      show = (tr.dataset.track === 'track_b' && !tracks.includes('track_a'));
+    } else if (mode !== 'all') {
+      show = tracks.includes(mode);
+    }
+    tr.style.display = show ? '' : 'none';
+  });
+}
+let sortDir = {};
+function sortLb(thEl) {
+  const trHead = (typeof thEl === 'number') ? document.querySelector('#lbTable thead tr') : thEl.parentElement;
+  const colIdx = (typeof thEl === 'number') ? thEl : Array.from(trHead.children).indexOf(thEl);
+  const tbody = document.querySelector('#lbTable tbody');
+  const rows = Array.from(tbody.querySelectorAll('tr'));
+  sortDir[colIdx] = !(sortDir[colIdx] === true);
+  const desc = sortDir[colIdx];
+  rows.sort((a, b) => {
+    const rawA = a.children[colIdx].dataset.sort;
+    const rawB = b.children[colIdx].dataset.sort;
+    const va = (rawA === undefined || rawA === '' || rawA === 'NaN') ? Number.NaN : parseFloat(rawA);
+    const vb = (rawB === undefined || rawB === '' || rawB === 'NaN') ? Number.NaN : parseFloat(rawB);
+    const na = Number.isNaN(va), nb = Number.isNaN(vb);
+    if (na && nb) return 0;
+    if (na) return 1;
+    if (nb) return -1;
+    return desc ? (vb - va) : (va - vb);
+  });
+  rows.forEach(r => tbody.appendChild(r));
+  if (trHead) {
+    Array.from(trHead.children).forEach((th, idx) => {
+      if (!th.classList.contains('sortable')) return;
+      const base = th.dataset.label || th.textContent.replace(/\s*[⇅▲▼]\s*$/, '');
+      th.dataset.label = base;
+      th.textContent = base + ' ' + (idx === colIdx ? (desc ? '▼' : '▲') : '⇅');
+    });
+  }
+}
+function filterMatrixLevel(lv, btn) {
+  activeLevel = lv;
+  document.querySelectorAll('.toolbar .btn').forEach(b => {
+    if (b.getAttribute('onclick') && b.getAttribute('onclick').startsWith('filterMatrixLevel')) b.classList.remove('active');
+  });
+  btn.classList.add('active');
+  applyMatrixFilter();
+}
+function applyMatrixFilter() {
+  const q = (document.getElementById('taskFilterInp').value || '').trim().toUpperCase();
+  document.querySelectorAll('#matrixTable tbody tr').forEach(tr => {
+    const lvOk = (activeLevel === 'ALL' || tr.dataset.level === activeLevel);
+    const txt = (tr.children[0].textContent + ' ' + tr.dataset.domain).toUpperCase();
+    const qOk = (!q || txt.includes(q));
+    tr.style.display = (lvOk && qOk) ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>

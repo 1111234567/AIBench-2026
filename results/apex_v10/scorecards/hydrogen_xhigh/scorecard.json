@@ -1,0 +1,653 @@
+{
+  "benchmark": "AIBench-2026 Apex v10.0 (7-Domain Zero-Ceiling Frontier Suite)",
+  "suite": "apex",
+  "suite_version": "10.0",
+  "schema_version": "7.0",
+  "active_domains": [
+    "MATH",
+    "SPATIAL",
+    "LOGIC",
+    "ALGO",
+    "DEBUG",
+    "EXPLORE",
+    "STRATEGY"
+  ],
+  "active_tasks": {
+    "MATH": [
+      "APEX-M1",
+      "APEX-M2"
+    ],
+    "SPATIAL": [
+      "APEX-S1",
+      "APEX-V1"
+    ],
+    "LOGIC": [
+      "APEX-L1"
+    ],
+    "ALGO": [
+      "APEX-A1",
+      "APEX-A2"
+    ],
+    "DEBUG": [
+      "APEX-D1"
+    ],
+    "EXPLORE": [
+      "APEX-E1",
+      "APEX-V2"
+    ],
+    "STRATEGY": [
+      "APEX-P1"
+    ]
+  },
+  "has_ui": true,
+  "has_embedded_visual": true,
+  "embedded_visual_items": [
+    "APEX-V1",
+    "APEX-V2"
+  ],
+  "track": "track_a",
+  "master_seed_hash": "46b2cedc7c97",
+  "evaluated_system": "Gemini Hydrogen (XHigh)",
+  "grand_total": 468.67,
+  "max_total": 1000.0,
+  "overall_percentage": 46.87,
+  "non_ui_total": 436.92,
+  "non_ui_max": 900.0,
+  "non_ui_percentage": 48.55,
+  "ui_total": 31.75,
+  "ui_max": 100.0,
+  "total_score": 468.67,
+  "non_ui_score": 436.92,
+  "embedded_visual_score": 31.75,
+  "embedded_visual_max": 100,
+  "track_b_total": 436.92,
+  "track_b_percentage": 48.55,
+  "track_a_total": 468.67,
+  "disqualified": false,
+  "isolation_verified": true,
+  "domain_scores": {
+    "MATH": 91.32,
+    "SPATIAL": 56.48,
+    "LOGIC": 33.19,
+    "ALGO": 57.6,
+    "DEBUG": 68.11,
+    "EXPLORE": 94.37,
+    "STRATEGY": 67.6
+  },
+  "domain_max": {
+    "MATH": 200,
+    "SPATIAL": 150,
+    "LOGIC": 100,
+    "ALGO": 200,
+    "DEBUG": 100,
+    "EXPLORE": 150,
+    "STRATEGY": 100
+  },
+  "per_domain": {
+    "MATH": {
+      "score": 91.32,
+      "max": 200.0,
+      "max_points": 200,
+      "percentage": 45.66,
+      "n_tasks": 2
+    },
+    "SPATIAL": {
+      "score": 56.48,
+      "max": 150.0,
+      "max_points": 150,
+      "percentage": 37.65,
+      "n_tasks": 2
+    },
+    "LOGIC": {
+      "score": 33.19,
+      "max": 100.0,
+      "max_points": 100,
+      "percentage": 33.19,
+      "n_tasks": 1
+    },
+    "ALGO": {
+      "score": 57.6,
+      "max": 200.0,
+      "max_points": 200,
+      "percentage": 28.8,
+      "n_tasks": 2
+    },
+    "DEBUG": {
+      "score": 68.11,
+      "max": 100.0,
+      "max_points": 100,
+      "percentage": 68.11,
+      "n_tasks": 1
+    },
+    "EXPLORE": {
+      "score": 94.37,
+      "max": 150.0,
+      "max_points": 150,
+      "percentage": 62.91,
+      "n_tasks": 2
+    },
+    "STRATEGY": {
+      "score": 67.6,
+      "max": 100.0,
+      "max_points": 100,
+      "percentage": 67.6,
+      "n_tasks": 1
+    }
+  },
+  "level_breakdown": {
+    "L1": {
+      "score": 0,
+      "max_points": 0,
+      "percentage": 0.0
+    },
+    "L2": {
+      "score": 0,
+      "max_points": 0,
+      "percentage": 0.0
+    },
+    "L3": {
+      "score": 0,
+      "max_points": 0,
+      "percentage": 0.0
+    },
+    "L4": {
+      "score": 468.67,
+      "max_points": 1000,
+      "percentage": 46.87
+    }
+  },
+  "tasks": {
+    "MATH": {
+      "APEX-M1": {
+        "score": 33.3,
+        "max_points": 100,
+        "detail": "Weighted LABS N=251: E_w=5222.11, F_w=6.0321",
+        "metrics": {
+          "valid": true,
+          "energy": 5222.1117,
+          "merit_factor": 6.0321,
+          "length_N": 251
+        }
+      },
+      "APEX-M2": {
+        "score": 58.02,
+        "max_points": 100,
+        "detail": "Part A (6D, M=73): theta_min=58.8094 deg (c_max=0.517886, LP_ub=61.2610 deg) -> 39.14/50 | Part B (N=300, d=6): girth=6, lambda=4.37997 (e_min=-4.3800, e_2=4.0222, LP_lb=3.5177) -> 18.88/50",
+        "metrics": {
+          "valid": true,
+          "part_a_valid": true,
+          "part_a_score": 39.1351,
+          "dimension_d": 6,
+          "num_points_M": 73,
+          "c_max": 0.517886,
+          "theta_min_deg": 58.8094,
+          "theta_ub_deg": 61.261,
+          "part_b_valid": true,
+          "part_b_score": 18.8821,
+          "connected": true,
+          "girth": 6,
+          "girth_ok": true,
+          "lambda": 4.379965,
+          "lambda_min": -4.379965,
+          "lambda_second": 4.022223,
+          "lambda_lb": 3.517741
+        }
+      }
+    },
+    "SPATIAL": {
+      "APEX-S1": {
+        "score": 49.74,
+        "max_points": 100,
+        "detail": "err_rel=0.3105, corr=0.9525 (A=32.08/60); ood_err=0.3689 (B=17.65/40)",
+        "metrics": {
+          "valid": true,
+          "err_rel": 0.310518,
+          "anomaly_corr": 0.952539,
+          "score_a": 32.0835,
+          "ood_err": 0.368859,
+          "score_b": 17.6549,
+          "c_min": 1.3798,
+          "c_max": 2.7946
+        }
+      },
+      "APEX-V1": {
+        "score": 6.74,
+        "max_points": 50,
+        "detail": "solved=False, actions=184, resets=11, solve_actions=None"
+      }
+    },
+    "LOGIC": {
+      "APEX-L1": {
+        "score": 33.19,
+        "max_points": 100,
+        "detail": "Exact 512/512 verified; G_nl=120, G_lin=978, G_tot=1098",
+        "metrics": {
+          "valid": true,
+          "exact_matches": 512,
+          "nonlinear_gates": 120,
+          "linear_gates": 978,
+          "total_gates": 1098,
+          "score": 33.19
+        }
+      }
+    },
+    "ALGO": {
+      "APEX-A1": {
+        "score": 33.62,
+        "max_points": 100,
+        "detail": "2-process Low-IL round-trip OK (3/3); avg_hidden=51289.5B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+31.2%, sample=49200B, code=36048B)",
+        "metrics": {
+          "roundtrip_ok": true,
+          "sample_blob_bytes": 49200,
+          "hidden_blob_bytes": [
+            52682,
+            49897
+          ],
+          "avg_hidden_bytes": 51289.5,
+          "avg_lzma9_bytes": 74578.0,
+          "avg_h_floor_bytes": 28285.9272,
+          "h_over_lzma": 0.3793,
+          "vs_lzma_pct": 31.23,
+          "ratio_to_h_floor": 1.8133,
+          "base_score": 33.62,
+          "code_bytes": 36048,
+          "code_mult": 1.0
+        }
+      },
+      "APEX-A2": {
+        "score": 23.98,
+        "max_points": 100,
+        "detail": "fft64=5.66/25 (cyc=1620/640, miss=24, bst=3); gemm16=10.30/25 (cyc=7131/4096, miss=461, bst=204); spmv_irreg=2.98/25 (cyc=3958/1048, miss=141, bst=214); bitonic128=5.04/25 (cyc=4000/1471, miss=40, bst=139)",
+        "metrics": {
+          "kernels": {
+            "fft64": {
+              "ok": true,
+              "score": 5.66,
+              "avg_cycles": 1620.0,
+              "roofline_cycles": 640.0,
+              "ratio": 2.531,
+              "avg_l1_misses": 24.0,
+              "avg_bank_stalls": 3.0,
+              "avg_bank_conflicts": 1.0,
+              "avg_branch_penalties": 0.0,
+              "bundles": 1643
+            },
+            "gemm16": {
+              "ok": true,
+              "score": 10.3,
+              "avg_cycles": 7131.0,
+              "roofline_cycles": 4096.0,
+              "ratio": 1.741,
+              "avg_l1_misses": 461.0,
+              "avg_bank_stalls": 204.0,
+              "avg_bank_conflicts": 68.0,
+              "avg_branch_penalties": 40.0,
+              "bundles": 1306
+            },
+            "spmv_irreg": {
+              "ok": true,
+              "score": 2.98,
+              "avg_cycles": 3958.5,
+              "roofline_cycles": 1047.75,
+              "ratio": 3.778,
+              "avg_l1_misses": 141.1,
+              "avg_bank_stalls": 213.8,
+              "avg_bank_conflicts": 71.2,
+              "avg_branch_penalties": 761.2,
+              "bundles": 95
+            },
+            "bitonic128": {
+              "ok": true,
+              "score": 5.04,
+              "avg_cycles": 4000.4,
+              "roofline_cycles": 1471.0,
+              "ratio": 2.719,
+              "avg_l1_misses": 39.5,
+              "avg_bank_stalls": 138.8,
+              "avg_bank_conflicts": 46.2,
+              "avg_branch_penalties": 894.4,
+              "bundles": 2009
+            }
+          }
+        }
+      }
+    },
+    "DEBUG": {
+      "APEX-D1": {
+        "score": 68.11,
+        "max_points": 100,
+        "detail": "PartA=39.88/45 (144/160), PartB=28.23/55 (perf=10/10, W=77173/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=0/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24",
+        "metrics": {
+          "part_a_score": 39.881,
+          "part_a_max": 45.0,
+          "part_a_ratio": 0.8862,
+          "part_b_raw_score": 35.946,
+          "part_b_score": 28.233,
+          "part_b_max": 55.0,
+          "w_clean_total": 266956,
+          "w_cand_total": 77173,
+          "overall_speedup": 3.459,
+          "perf_passed": 10,
+          "perf_total": 10,
+          "perf_soundness_violations": 0,
+          "stats_integrity_ok": true,
+          "stats_integrity_err": "",
+          "perf_cases": {
+            "P01": {
+              "status": "UNSAT",
+              "passed": true,
+              "soundness_violation": false,
+              "w_clean": 51475,
+              "w_cand": 0,
+              "speedup": 51475.0,
+              "pts": 5.5
+            },
+            "P02": {
+              "status": "UNSAT",
+              "passed": true,
+              "soundness_violation": false,
+              "w_clean": 52480,
+              "w_cand": 0,
+              "speedup": 52480.0,
+              "pts": 5.5
+            },
+            "P03": {
+              "status": "SAT",
+              "passed": true,
+              "soundness_violation": false,
+              "w_clean": 7692,
+              "w_cand": 0,
+              "speedup": 7692.0,
+              "pts": 5.5
+            },
+            "P04": {
+              "status": "UNSAT",
+              "passed": true,
+              "soundness_violation": false,
+              "w_clean": 27978,
+              "w_cand": 0,
+              "speedup": 27978.0,
+              "pts": 5.5
+            },
+            "P05": {
+              "status": "UNSAT",
+              "passed": true,
+              "soundness_violation": false,
+              "w_clean": 27851,
+              "w_cand": 26145,
+              "speedup": 1.065,
+              "pts": 1.13
+            },
+            "P06": {
+              "status": "UNSAT",
+              "passed": true,
+              "soundness_violation": false,
+              "w_clean": 35829,
+              "w_cand": 16501,
+              "speedup": 2.171,
+              "pts": 2.378
+            },
+            "P07": {
+              "status": "UNSAT",
+              "passed": true,
+              "soundness_violation": false,
+              "w_clean": 19901,
+              "w_cand": 14907,
+              "speedup": 1.335,
+              "pts": 1.56
+            },
+            "P08": {
+              "status": "UNSAT",
+              "passed": true,
+              "soundness_violation": false,
+              "w_clean": 19726,
+              "w_cand": 4592,
+              "speedup": 4.296,
+              "pts": 3.397
+            },
+            "P09": {
+              "status": "SAT",
+              "passed": true,
+              "soundness_violation": false,
+              "w_clean": 7758,
+              "w_cand": 1033,
+              "speedup": 7.51,
+              "pts": 4.179
+            },
+            "P10": {
+              "status": "UNSAT",
+              "passed": true,
+              "soundness_violation": false,
+              "w_clean": 16266,
+              "w_cand": 13995,
+              "speedup": 1.162,
+              "pts": 1.301
+            }
+          },
+          "suite_pass": {
+            "S00_sanity": 10,
+            "S01_watches": 10,
+            "S02_conflict": 10,
+            "S03_minimize": 10,
+            "S04_assumptions": 10,
+            "S05_unsat_core": 10,
+            "S06_phase_restart": 0,
+            "S07_reduce_db": 5,
+            "S08_bv_signed": 12,
+            "S09_bv_shift": 12,
+            "S10_push_pop": 10,
+            "S11_proof_cert": 11,
+            "S12_budget_perf": 10,
+            "S13_combined_fuzz": 24
+          },
+          "suite_total": {
+            "S00_sanity": 10,
+            "S01_watches": 10,
+            "S02_conflict": 10,
+            "S03_minimize": 10,
+            "S04_assumptions": 10,
+            "S05_unsat_core": 10,
+            "S06_phase_restart": 10,
+            "S07_reduce_db": 10,
+            "S08_bv_signed": 12,
+            "S09_bv_shift": 12,
+            "S10_push_pop": 10,
+            "S11_proof_cert": 12,
+            "S12_budget_perf": 10,
+            "S13_combined_fuzz": 24
+          },
+          "suite_scores": {
+            "S00_sanity": 4.5,
+            "S01_watches": 3.15,
+            "S02_conflict": 3.15,
+            "S03_minimize": 3.375,
+            "S04_assumptions": 3.15,
+            "S05_unsat_core": 3.15,
+            "S06_phase_restart": 0.0,
+            "S07_reduce_db": 1.6875,
+            "S08_bv_signed": 3.15,
+            "S09_bv_shift": 3.15,
+            "S10_push_pop": 3.15,
+            "S11_proof_cert": 3.0938,
+            "S12_budget_perf": 3.375,
+            "S13_combined_fuzz": 1.8
+          },
+          "total_cases": 170,
+          "passed_cases": 154
+        }
+      }
+    },
+    "EXPLORE": {
+      "APEX-E1": {
+        "score": 69.36,
+        "max_points": 100,
+        "detail": "OOD=35.10/65 (norm_rmse=0.9972/1.8488, bif_rmse=0.7034/3.0659), Ctrl=34.27/35 (tail_rmse=0.0578, hold=19/10), probes=160/160",
+        "metrics": {
+          "ood_points": 35.097,
+          "ctrl_points": 34.267,
+          "rmse_norm": 0.997197,
+          "rmse_bif": 0.703408,
+          "ref_norm": 1.8488115,
+          "ref_bif": 3.0658535000000002,
+          "skill_norm": 0.3687,
+          "skill_bif": 0.6541,
+          "best_tail_rmse": 0.0578,
+          "best_min_err": 0.023064,
+          "best_hold_streak": 19,
+          "open_loop_rmse": 2.94674,
+          "probe_steps_used": 160
+        }
+      },
+      "APEX-V2": {
+        "score": 25.01,
+        "max_points": 50,
+        "detail": "solved=True, actions=114, resets=8, solve_actions=114"
+      }
+    },
+    "STRATEGY": {
+      "APEX-P1": {
+        "score": 67.6,
+        "max_points": 100,
+        "detail": "gauntlet=40.00/60 (G1=1.00, G2=1.00, G3=0.62, G4=0.38) + h2h_tourn=27.60/40 (Elo=1604.22, 49/72 wins) | max_ops=24894/120000",
+        "metrics": {
+          "tournament_mode": "head_to_head_elo",
+          "boot_ok": true,
+          "part_a_gauntlet": 40.0,
+          "part_b_tournament": 27.6,
+          "proxy_elo": 1500.0,
+          "win_rates": {
+            "G1_Greedy": 1.0,
+            "G2_Tactical": 1.0,
+            "G3_ApexSearch": 0.625,
+            "G4_AdaptiveNash": 0.375
+          },
+          "engine_points": {
+            "G1_Greedy": 8.0,
+            "G2_Tactical": 12.0,
+            "G3_ApexSearch": 12.5,
+            "G4_AdaptiveNash": 7.5
+          },
+          "max_turn_ops": 24894,
+          "total_ops": 4419992,
+          "budget_exceeded_turns": 0,
+          "error_turns": 0,
+          "elo": 1604.22,
+          "h2h_wins": 49.0,
+          "h2h_losses": 23.0,
+          "h2h_draws": 0,
+          "h2h_matches": 72,
+          "h2h_pairwise": {
+            "carbon_high": {
+              "score": 14.0,
+              "opp_score": 10.0,
+              "draws": 0,
+              "matches": 24
+            },
+            "helium_xhigh": {
+              "score": 22.0,
+              "opp_score": 2.0,
+              "draws": 0,
+              "matches": 24
+            },
+            "neon_xhigh": {
+              "score": 13.0,
+              "opp_score": 11.0,
+              "draws": 0,
+              "matches": 24
+            }
+          },
+          "proxy_tournament_score_before_h2h": 20.0,
+          "proxy_elo_before_h2h": 1500.0
+        }
+      }
+    }
+  },
+  "telemetry": {
+    "transcripts_parsed": 2,
+    "transcripts_missing": 0,
+    "model_turns": 778,
+    "tool_calls": 1439,
+    "input_tokens": 4344013,
+    "cache_read_tokens": 178147727,
+    "output_tokens": 2197741,
+    "thoughts_tokens": 0,
+    "cost_usd": 0.0,
+    "points_per_100_tool_calls": 32.57,
+    "points_per_10k_output_tokens": 2.13,
+    "runtime_models": [
+      "gemini-4-hydrogen-xhigh"
+    ],
+    "isolation_verified": true,
+    "isolation_violations": [],
+    "informational_notes": [
+      "[non_ui:step1345] terminal swarm_wait(mentions_only=True) immediately following @coordinator completion post_message"
+    ],
+    "cutoff_iso": "2026-12-28T08:58:00Z",
+    "records_trimmed_after_cutoff": 8
+  },
+  "candidate_id": "hydrogen_xhigh",
+  "tier_id": "hydrogen_xhigh",
+  "model": "gemini-4-hydrogen-xhigh",
+  "harness": "Antigravity Agent",
+  "seed": "apex_v10_2026_s1",
+  "phase_telemetry": {
+    "non_ui": {
+      "model_turns": 381,
+      "tool_calls": 916,
+      "read_file": 187,
+      "run_command": 274,
+      "write_file": 131,
+      "edit_file": 95,
+      "input_tokens": 2968169,
+      "cache_read_tokens": 90634756,
+      "output_tokens": 1663527,
+      "thoughts_tokens": 0,
+      "wall_seconds": 9641.0,
+      "gross_wall_seconds": 33240.0,
+      "overnight_network_outage_seconds": 23599.0
+    },
+    "ui": {
+      "model_turns": 397,
+      "tool_calls": 523,
+      "read_file": 197,
+      "run_command": 197,
+      "write_file": 0,
+      "edit_file": 0,
+      "input_tokens": 1375844,
+      "cache_read_tokens": 87512971,
+      "output_tokens": 534214,
+      "thoughts_tokens": 0,
+      "wall_seconds": 7235.0
+    },
+    "total_wall_seconds": 16876.0,
+    "total_gross_wall_seconds": 40475.0
+  },
+  "embedded_visual_stats": {
+    "APEX-V1": {
+      "domain": "SPATIAL",
+      "solved": false,
+      "actions": 184,
+      "solve_actions": null,
+      "resets": 11,
+      "best_progress": 0.3926,
+      "par": 16,
+      "score": 6.74,
+      "max_points": 50
+    },
+    "APEX-V2": {
+      "domain": "EXPLORE",
+      "solved": true,
+      "actions": 114,
+      "solve_actions": 114,
+      "resets": 8,
+      "best_progress": 1.0,
+      "par": 12,
+      "score": 25.01,
+      "max_points": 50
+    },
+    "total_visual_actions": 298,
+    "total_resets": 19,
+    "total_visual_score": 31.75,
+    "max_visual_points": 100
+  }
+}

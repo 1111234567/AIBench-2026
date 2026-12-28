@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aibench-2026"
+version = "10.0.0"
+description = "AIBench-2026 Apex v10.0: OS-Sandboxed, Anti-Saturation 7-Domain Frontier Intelligence Benchmark Suite (11 Tasks, 1,000 pts)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+keywords = [
+    "ai-benchmark",
+    "llm-evaluation",
+    "agent-harness",
+    "apex-v10",
+    "anti-saturation",
+    "pde-inversion",
+    "cdcl-sat",
+    "alien-visual",
+    "zero-sum-arena",
+    "sandbox",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+aibench = "aibench:main"
+
+[project.optional-dependencies]
+stats = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+]
+ui = [
+    "playwright>=1.44",
+]
+dev = [
+    "pytest>=7.4",
+]
+all = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "playwright>=1.44",
+    "pytest>=7.4",
+]
+
+[tool.setuptools]
+py-modules = ["aibench"]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["engine*", "configs*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+configs = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+norecursedirs = ["results", "submissions_archive", "releases", ".git", "build", "dist"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+extend-exclude = ["results", "submissions_archive", "releases"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501"]

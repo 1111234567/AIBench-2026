@@ -1,0 +1,72 @@
+{
+  "schema_version": "7.0",
+  "suite_version": "10.0",
+  "benchmark": "AIBench-2026 Apex v10.0 Model x Harness Strategy Ablation Template",
+  "suite": "apex",
+  "mode": "full",
+  "include_ui": false,
+  "domains": [
+    "MATH",
+    "SPATIAL",
+    "LOGIC",
+    "ALGO",
+    "DEBUG",
+    "EXPLORE",
+    "STRATEGY"
+  ],
+  "seeds": [
+    "apex_v10_seed_1",
+    "apex_v10_seed_2",
+    "apex_v10_seed_3"
+  ],
+  "model_transparency_notes": [
+    "Holds the underlying foundation model fixed while varying Harness strategy across direct, react, plan_verify, and adaptive_budget.",
+    "Requires OPENAI_API_KEY in runtime environment (swap provider/api_key_env/model to ablate Anthropic or Gemini models)."
+  ],
+  "candidates": [
+    {
+      "candidate_id": "model_direct",
+      "adapter": "builtin_llm",
+      "provider": "openai",
+      "model": "gpt-4o",
+      "api_key_env": "OPENAI_API_KEY",
+      "harness_strategy": "direct",
+      "harness": "direct",
+      "short_label": "DIRECT",
+      "color": "#f59e0b"
+    },
+    {
+      "candidate_id": "model_react",
+      "adapter": "builtin_llm",
+      "provider": "openai",
+      "model": "gpt-4o",
+      "api_key_env": "OPENAI_API_KEY",
+      "harness_strategy": "react",
+      "harness": "react",
+      "short_label": "REACT",
+      "color": "#10b981"
+    },
+    {
+      "candidate_id": "model_plan_verify",
+      "adapter": "builtin_llm",
+      "provider": "openai",
+      "model": "gpt-4o",
+      "api_key_env": "OPENAI_API_KEY",
+      "harness_strategy": "plan_verify",
+      "harness": "plan_verify",
+      "short_label": "PLAN-VERIFY",
+      "color": "#a855f7"
+    },
+    {
+      "candidate_id": "model_adaptive_budget",
+      "adapter": "builtin_llm",
+      "provider": "openai",
+      "model": "gpt-4o",
+      "api_key_env": "OPENAI_API_KEY",
+      "harness_strategy": "adaptive_budget",
+      "harness": "adaptive_budget",
+      "short_label": "ADAPT-BUDGET",
+      "color": "#38bdf8"
+    }
+  ]
+}

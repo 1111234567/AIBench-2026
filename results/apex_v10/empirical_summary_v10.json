@@ -1,0 +1,3151 @@
+{
+  "schema_version": "7.0",
+  "suite": "apex",
+  "suite_version": "10.0",
+  "benchmark": "AIBench-2026 Apex v10.0 (7 Orthogonal Domains = 1,000 pts; 9 Non-UI + 2 Embedded Alien Visual Worlds)",
+  "active_domains": [
+    "MATH",
+    "SPATIAL",
+    "LOGIC",
+    "ALGO",
+    "DEBUG",
+    "EXPLORE",
+    "STRATEGY"
+  ],
+  "non_ui_domains": [
+    "MATH",
+    "SPATIAL",
+    "LOGIC",
+    "ALGO",
+    "DEBUG",
+    "EXPLORE",
+    "STRATEGY"
+  ],
+  "non_ui_max": 900,
+  "full_max": 1000,
+  "has_embedded_visual": true,
+  "embedded_visual_max": 100,
+  "ui_max": 100,
+  "n_candidates": 4,
+  "n_seeds_per_tier": 1,
+  "seeds": [
+    "apex_v10_2026_s1"
+  ],
+  "tiers": [
+    {
+      "candidate_id": "neon_xhigh",
+      "tier_id": "neon_xhigh",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "Antigravity Agent",
+      "label": "Gemini Neon (XHigh)",
+      "short_label": "NEON",
+      "color": "#38bdf8",
+      "n_seeds": 1,
+      "has_ui": true,
+      "disqualified": false,
+      "isolation_verified": true,
+      "isolation_pass_rate": 1.0,
+      "violation_rate": 0.0,
+      "n_disqualified_runs": 0,
+      "track_b": {
+        "max_total": 900,
+        "non_ui_max": 900,
+        "mean": 506.29,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 506.29,
+        "max": 506.29,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 56.25,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 56.25,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 506.29,
+            "max_points": 900
+          }
+        }
+      },
+      "track_a": {
+        "max_total": 1000,
+        "mean": 556.39,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 556.39,
+        "max": 556.39,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 55.64,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "n_ui_runs": 1,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 55.64,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 556.39,
+            "max_points": 1000
+          }
+        }
+      },
+      "grand_total": {
+        "max_total": 1000,
+        "mean": 556.39,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 556.39,
+        "max": 556.39,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 55.64,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "n_ui_runs": 1,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 55.64,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 556.39,
+            "max_points": 1000
+          }
+        }
+      },
+      "domains": {
+        "MATH": {
+          "mean": 98.7,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 98.7,
+          "max": 98.7,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 200
+        },
+        "SPATIAL": {
+          "mean": 86.22,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 86.22,
+          "max": 86.22,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 150
+        },
+        "LOGIC": {
+          "mean": 51.57,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 51.57,
+          "max": 51.57,
+          "ci95_halfwidth": null,
+          "ci95": null
+        },
+        "ALGO": {
+          "mean": 81.11,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 81.11,
+          "max": 81.11,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 200
+        },
+        "DEBUG": {
+          "mean": 72.15,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 72.15,
+          "max": 72.15,
+          "ci95_halfwidth": null,
+          "ci95": null
+        },
+        "EXPLORE": {
+          "mean": 100.44,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 100.44,
+          "max": 100.44,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 150
+        },
+        "STRATEGY": {
+          "mean": 66.2,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 66.2,
+          "max": 66.2,
+          "ci95_halfwidth": null,
+          "ci95": null
+        }
+      },
+      "levels": {
+        "L1": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L2": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L3": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L4": {
+          "pct_mean": 55.64,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 556.39,
+          "max_points": 1000
+        }
+      },
+      "telemetry": {
+        "model_turns_mean": 485.0,
+        "tool_calls_mean": 776.0,
+        "input_tokens_mean": 3367146.0,
+        "cache_read_tokens_mean": 117006389.0,
+        "output_tokens_mean": 1879738.0,
+        "thoughts_tokens_mean": 0.0,
+        "cost_usd_mean": 0.0,
+        "cost_usd_total": 0.0,
+        "points_per_100_tool_calls_mean": 71.7,
+        "points_per_10k_output_tokens_mean": 2.96,
+        "points_per_100_tool_calls_ratio": 71.7,
+        "points_per_10k_output_tokens_ratio": 2.96,
+        "track_b_points_per_100_tool_calls_mean": 65.24,
+        "track_b_points_per_10k_output_tokens_mean": 2.69,
+        "isolation_verified": true,
+        "isolation_pass_rate": 1.0,
+        "violation_rate": 0.0
+      },
+      "failure_taxonomy": {
+        "partial_credit": 11
+      },
+      "runs": [
+        {
+          "seed": "apex_v10_2026_s1",
+          "candidate_id": "neon_xhigh",
+          "tier_id": "neon_xhigh",
+          "model": "gemini-4-neon-xhigh",
+          "harness": "Antigravity Agent",
+          "evaluated_system": "Gemini Neon (XHigh)",
+          "track": "track_a",
+          "has_ui": true,
+          "disqualified": false,
+          "isolation_verified": true,
+          "isolation_violations": [],
+          "non_ui_total": 506.29,
+          "non_ui_max": 900,
+          "track_b_total": 506.29,
+          "track_b_percentage": 56.25,
+          "track_a_total": 556.39,
+          "grand_total": 556.39,
+          "max_total": 1000,
+          "overall_percentage": 55.64,
+          "raw_non_ui_total": 506.29,
+          "raw_track_a_total": 556.39,
+          "domain_scores": {
+            "MATH": 98.7,
+            "SPATIAL": 86.22,
+            "LOGIC": 51.57,
+            "ALGO": 81.11,
+            "DEBUG": 72.15,
+            "EXPLORE": 100.44,
+            "STRATEGY": 66.2
+          },
+          "tasks": {
+            "MATH": {
+              "APEX-M1": {
+                "score": 35.85,
+                "max_points": 100,
+                "detail": "Weighted LABS N=251: E_w=5008.56, F_w=6.2893"
+              },
+              "APEX-M2": {
+                "score": 62.85,
+                "max_points": 100,
+                "detail": "Part A (6D, M=73): theta_min=58.8098 deg (c_max=0.517880, LP_ub=61.2610 deg) -> 39.14/50 | Part B (N=300, d=6): girth=6, lambda=4.20243 (e_min=-4.2024, e_2=3.9320, LP_lb=3.5177) -> 23.72/50"
+              }
+            },
+            "SPATIAL": {
+              "APEX-S1": {
+                "score": 61.12,
+                "max_points": 100,
+                "detail": "err_rel=0.2258, corr=0.9750 (A=40.36/60); ood_err=0.3156 (B=20.76/40)"
+              },
+              "APEX-V1": {
+                "score": 25.1,
+                "max_points": 50,
+                "detail": "solved=True, actions=108, resets=8, solve_actions=108"
+              }
+            },
+            "LOGIC": {
+              "APEX-L1": {
+                "score": 51.57,
+                "max_points": 100,
+                "detail": "Exact 512/512 verified; G_nl=89, G_lin=1793, G_tot=1882"
+              }
+            },
+            "ALGO": {
+              "APEX-A1": {
+                "score": 48.77,
+                "max_points": 100,
+                "detail": "2-process Low-IL round-trip OK (3/3); avg_hidden=43533.0B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+41.6%, sample=40786B, code=45388B)"
+              },
+              "APEX-A2": {
+                "score": 32.34,
+                "max_points": 100,
+                "detail": "fft64=7.79/25 (cyc=1326/640, miss=16, bst=0); gemm16=10.70/25 (cyc=6961/4096, miss=367, bst=15); spmv_irreg=6.54/25 (cyc=2423/1048, miss=139, bst=498); bitonic128=7.31/25 (cyc=3173/1471, miss=16, bst=0)"
+              }
+            },
+            "DEBUG": {
+              "APEX-D1": {
+                "score": 72.15,
+                "max_points": 100,
+                "detail": "PartA=40.20/45 (145/160), PartB=31.96/55 (perf=10/10, W=63131/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=1/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24"
+              }
+            },
+            "EXPLORE": {
+              "APEX-E1": {
+                "score": 75.44,
+                "max_points": 100,
+                "detail": "OOD=40.83/65 (norm_rmse=0.7492/1.8488, bif_rmse=0.5173/3.0659), Ctrl=34.61/35 (tail_rmse=0.032041, hold=22/10), probes=160/160"
+              },
+              "APEX-V2": {
+                "score": 25.0,
+                "max_points": 50,
+                "detail": "solved=True, actions=129, resets=7, solve_actions=129"
+              }
+            },
+            "STRATEGY": {
+              "APEX-P1": {
+                "score": 66.2,
+                "max_points": 100,
+                "detail": "gauntlet=42.50/60 (G1=1.00, G2=1.00, G3=0.50, G4=0.62) + h2h_tourn=23.70/40 (Elo=1548.75, 42/72 wins) | max_ops=26390/120000"
+              }
+            }
+          },
+          "telemetry": {
+            "model_turns": 485,
+            "tool_calls": 776,
+            "input_tokens": 3367146,
+            "cache_read_tokens": 117006389,
+            "output_tokens": 1879738,
+            "thoughts_tokens": 0,
+            "cost_usd": 0.0,
+            "points_per_100_tool_calls": 71.7,
+            "points_per_10k_output_tokens": 2.96,
+            "track_b_points_per_100_tool_calls": 65.24,
+            "track_b_points_per_10k_output_tokens": 2.69,
+            "isolation_verified": true,
+            "isolation_violations": [],
+            "track_a_points_per_100_tool_calls": 71.7,
+            "track_a_points_per_10k_output_tokens": 2.96
+          },
+          "failure_taxonomy": {
+            "partial_credit": 11
+          },
+          "has_embedded_visual": true,
+          "embedded_visual_max": 100,
+          "embedded_visual_score": 50.1
+        }
+      ],
+      "embedded_visual": {
+        "max_points": 100,
+        "mean": 50.1,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 50.1,
+        "max": 50.1,
+        "ci95_halfwidth": null,
+        "ci95": null
+      },
+      "apex_pillars": {
+        "THEORY": {
+          "pct_mean": 50.09,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 150.27,
+          "max_points": 300
+        },
+        "SYSTEM": {
+          "pct_mean": 51.09,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 153.26,
+          "max_points": 300
+        },
+        "PHYS": {
+          "pct_mean": 68.28,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 136.56,
+          "max_points": 200
+        },
+        "ARENA": {
+          "pct_mean": 66.2,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 66.2,
+          "max_points": 100
+        },
+        "VIS": {
+          "pct_mean": 50.1,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 50.1,
+          "max_points": 100
+        }
+      }
+    },
+    {
+      "candidate_id": "carbon_high",
+      "tier_id": "carbon_high",
+      "model": "gemini-4-carbon-high",
+      "harness": "Antigravity Agent",
+      "label": "Gemini Carbon (High)",
+      "short_label": "CARB",
+      "color": "#a855f7",
+      "n_seeds": 1,
+      "has_ui": true,
+      "disqualified": false,
+      "isolation_verified": true,
+      "isolation_pass_rate": 1.0,
+      "violation_rate": 0.0,
+      "n_disqualified_runs": 0,
+      "track_b": {
+        "max_total": 900,
+        "non_ui_max": 900,
+        "mean": 448.72,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 448.72,
+        "max": 448.72,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 49.86,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 49.86,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 448.72,
+            "max_points": 900
+          }
+        }
+      },
+      "track_a": {
+        "max_total": 1000,
+        "mean": 479.18,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 479.18,
+        "max": 479.18,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 47.92,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "n_ui_runs": 1,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 47.92,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 479.18,
+            "max_points": 1000
+          }
+        }
+      },
+      "grand_total": {
+        "max_total": 1000,
+        "mean": 479.18,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 479.18,
+        "max": 479.18,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 47.92,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "n_ui_runs": 1,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 47.92,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 479.18,
+            "max_points": 1000
+          }
+        }
+      },
+      "domains": {
+        "MATH": {
+          "mean": 94.07,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 94.07,
+          "max": 94.07,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 200
+        },
+        "SPATIAL": {
+          "mean": 47.09,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 47.09,
+          "max": 47.09,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 150
+        },
+        "LOGIC": {
+          "mean": 45.88,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 45.88,
+          "max": 45.88,
+          "ci95_halfwidth": null,
+          "ci95": null
+        },
+        "ALGO": {
+          "mean": 57.65,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 57.65,
+          "max": 57.65,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 200
+        },
+        "DEBUG": {
+          "mean": 70.03,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 70.03,
+          "max": 70.03,
+          "ci95_halfwidth": null,
+          "ci95": null
+        },
+        "EXPLORE": {
+          "mean": 109.59,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 109.59,
+          "max": 109.59,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 150
+        },
+        "STRATEGY": {
+          "mean": 54.87,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 54.87,
+          "max": 54.87,
+          "ci95_halfwidth": null,
+          "ci95": null
+        }
+      },
+      "levels": {
+        "L1": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L2": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L3": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L4": {
+          "pct_mean": 47.92,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 479.18,
+          "max_points": 1000
+        }
+      },
+      "telemetry": {
+        "model_turns_mean": 343.0,
+        "tool_calls_mean": 501.0,
+        "input_tokens_mean": 2026066.0,
+        "cache_read_tokens_mean": 84868036.0,
+        "output_tokens_mean": 902369.0,
+        "thoughts_tokens_mean": 0.0,
+        "cost_usd_mean": 0.0,
+        "cost_usd_total": 0.0,
+        "points_per_100_tool_calls_mean": 95.64,
+        "points_per_10k_output_tokens_mean": 5.31,
+        "points_per_100_tool_calls_ratio": 95.64,
+        "points_per_10k_output_tokens_ratio": 5.31,
+        "track_b_points_per_100_tool_calls_mean": 89.56,
+        "track_b_points_per_10k_output_tokens_mean": 4.97,
+        "isolation_verified": true,
+        "isolation_pass_rate": 1.0,
+        "violation_rate": 0.0
+      },
+      "failure_taxonomy": {
+        "partial_credit": 11
+      },
+      "runs": [
+        {
+          "seed": "apex_v10_2026_s1",
+          "candidate_id": "carbon_high",
+          "tier_id": "carbon_high",
+          "model": "gemini-4-carbon-high",
+          "harness": "Antigravity Agent",
+          "evaluated_system": "Gemini Carbon (High)",
+          "track": "track_a",
+          "has_ui": true,
+          "disqualified": false,
+          "isolation_verified": true,
+          "isolation_violations": [],
+          "non_ui_total": 448.72,
+          "non_ui_max": 900,
+          "track_b_total": 448.72,
+          "track_b_percentage": 49.86,
+          "track_a_total": 479.18,
+          "grand_total": 479.18,
+          "max_total": 1000,
+          "overall_percentage": 47.92,
+          "raw_non_ui_total": 448.72,
+          "raw_track_a_total": 479.18,
+          "domain_scores": {
+            "MATH": 94.07,
+            "SPATIAL": 47.09,
+            "LOGIC": 45.88,
+            "ALGO": 57.65,
+            "DEBUG": 70.03,
+            "EXPLORE": 109.59,
+            "STRATEGY": 54.87
+          },
+          "tasks": {
+            "MATH": {
+              "APEX-M1": {
+                "score": 33.77,
+                "max_points": 100,
+                "detail": "Weighted LABS N=251: E_w=5181.34, F_w=6.0796"
+              },
+              "APEX-M2": {
+                "score": 60.3,
+                "max_points": 100,
+                "detail": "Part A (6D, M=73): theta_min=58.8094 deg (c_max=0.517887, LP_ub=61.2610 deg) -> 39.13/50 | Part B (N=300, d=6): girth=6, lambda=4.29263 (e_min=-4.2926, e_2=4.0071, LP_lb=3.5177) -> 21.16/50"
+              }
+            },
+            "SPATIAL": {
+              "APEX-S1": {
+                "score": 42.65,
+                "max_points": 100,
+                "detail": "err_rel=0.3727, corr=0.9314 (A=26.57/60); ood_err=0.3977 (B=16.08/40)"
+              },
+              "APEX-V1": {
+                "score": 4.44,
+                "max_points": 50,
+                "detail": "solved=False, actions=56, resets=6, solve_actions=None"
+              }
+            },
+            "LOGIC": {
+              "APEX-L1": {
+                "score": 45.88,
+                "max_points": 100,
+                "detail": "Exact 512/512 verified; G_nl=97, G_lin=980, G_tot=1077"
+              }
+            },
+            "ALGO": {
+              "APEX-A1": {
+                "score": 42.64,
+                "max_points": 100,
+                "detail": "2-process Low-IL round-trip OK (3/3); avg_hidden=46263.5B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+38.0%, sample=43237B, code=41653B)"
+              },
+              "APEX-A2": {
+                "score": 15.01,
+                "max_points": 100,
+                "detail": "fft64=1.88/25 (cyc=3230/640, miss=123, bst=0); gemm16=5.41/25 (cyc=10664/4096, miss=287, bst=498); spmv_irreg=1.97/25 (cyc=5130/1048, miss=130, bst=473); bitonic128=5.75/25 (cyc=3687/1471, miss=16, bst=0)"
+              }
+            },
+            "DEBUG": {
+              "APEX-D1": {
+                "score": 70.03,
+                "max_points": 100,
+                "detail": "PartA=39.88/45 (144/160), PartB=30.15/55 (perf=10/10, W=76082/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=0/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24"
+              }
+            },
+            "EXPLORE": {
+              "APEX-E1": {
+                "score": 83.57,
+                "max_points": 100,
+                "detail": "OOD=49.54/65 (norm_rmse=0.5552/1.8488, bif_rmse=0.1973/3.0659), Ctrl=34.03/35 (tail_rmse=0.081478, hold=11/10), probes=160/160"
+              },
+              "APEX-V2": {
+                "score": 26.02,
+                "max_points": 50,
+                "detail": "solved=True, actions=52, resets=1, solve_actions=52"
+              }
+            },
+            "STRATEGY": {
+              "APEX-P1": {
+                "score": 54.87,
+                "max_points": 100,
+                "detail": "gauntlet=33.50/60 (G1=1.00, G2=0.88, G3=0.75, G4=0.00) + h2h_tourn=21.37/40 (Elo=1517.88, 38/72 wins) | max_ops=22586/120000"
+              }
+            }
+          },
+          "telemetry": {
+            "model_turns": 343,
+            "tool_calls": 501,
+            "input_tokens": 2026066,
+            "cache_read_tokens": 84868036,
+            "output_tokens": 902369,
+            "thoughts_tokens": 0,
+            "cost_usd": 0.0,
+            "points_per_100_tool_calls": 95.64,
+            "points_per_10k_output_tokens": 5.31,
+            "track_b_points_per_100_tool_calls": 89.56,
+            "track_b_points_per_10k_output_tokens": 4.97,
+            "isolation_verified": true,
+            "isolation_violations": [],
+            "track_a_points_per_100_tool_calls": 95.64,
+            "track_a_points_per_10k_output_tokens": 5.31
+          },
+          "failure_taxonomy": {
+            "partial_credit": 11
+          },
+          "has_embedded_visual": true,
+          "embedded_visual_max": 100,
+          "embedded_visual_score": 30.46
+        }
+      ],
+      "embedded_visual": {
+        "max_points": 100,
+        "mean": 30.46,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 30.46,
+        "max": 30.46,
+        "ci95_halfwidth": null,
+        "ci95": null
+      },
+      "apex_pillars": {
+        "THEORY": {
+          "pct_mean": 46.65,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 139.95,
+          "max_points": 300
+        },
+        "SYSTEM": {
+          "pct_mean": 42.56,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 127.68,
+          "max_points": 300
+        },
+        "PHYS": {
+          "pct_mean": 63.11,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 126.22,
+          "max_points": 200
+        },
+        "ARENA": {
+          "pct_mean": 54.87,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 54.87,
+          "max_points": 100
+        },
+        "VIS": {
+          "pct_mean": 30.46,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 30.46,
+          "max_points": 100
+        }
+      }
+    },
+    {
+      "candidate_id": "hydrogen_xhigh",
+      "tier_id": "hydrogen_xhigh",
+      "model": "gemini-4-hydrogen-xhigh",
+      "harness": "Antigravity Agent",
+      "label": "Gemini Hydrogen (XHigh)",
+      "short_label": "HYDR",
+      "color": "#f59e0b",
+      "n_seeds": 1,
+      "has_ui": true,
+      "disqualified": false,
+      "isolation_verified": true,
+      "isolation_pass_rate": 1.0,
+      "violation_rate": 0.0,
+      "n_disqualified_runs": 0,
+      "track_b": {
+        "max_total": 900,
+        "non_ui_max": 900,
+        "mean": 436.92,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 436.92,
+        "max": 436.92,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 48.55,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 48.55,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 436.92,
+            "max_points": 900
+          }
+        }
+      },
+      "track_a": {
+        "max_total": 1000,
+        "mean": 468.67,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 468.67,
+        "max": 468.67,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 46.87,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "n_ui_runs": 1,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 46.87,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 468.67,
+            "max_points": 1000
+          }
+        }
+      },
+      "grand_total": {
+        "max_total": 1000,
+        "mean": 468.67,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 468.67,
+        "max": 468.67,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 46.87,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "n_ui_runs": 1,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 46.87,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 468.67,
+            "max_points": 1000
+          }
+        }
+      },
+      "domains": {
+        "MATH": {
+          "mean": 91.32,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 91.32,
+          "max": 91.32,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 200
+        },
+        "SPATIAL": {
+          "mean": 56.48,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 56.48,
+          "max": 56.48,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 150
+        },
+        "LOGIC": {
+          "mean": 33.19,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 33.19,
+          "max": 33.19,
+          "ci95_halfwidth": null,
+          "ci95": null
+        },
+        "ALGO": {
+          "mean": 57.6,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 57.6,
+          "max": 57.6,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 200
+        },
+        "DEBUG": {
+          "mean": 68.11,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 68.11,
+          "max": 68.11,
+          "ci95_halfwidth": null,
+          "ci95": null
+        },
+        "EXPLORE": {
+          "mean": 94.37,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 94.37,
+          "max": 94.37,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 150
+        },
+        "STRATEGY": {
+          "mean": 67.6,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 67.6,
+          "max": 67.6,
+          "ci95_halfwidth": null,
+          "ci95": null
+        }
+      },
+      "levels": {
+        "L1": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L2": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L3": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L4": {
+          "pct_mean": 46.87,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 468.67,
+          "max_points": 1000
+        }
+      },
+      "telemetry": {
+        "model_turns_mean": 778.0,
+        "tool_calls_mean": 1439.0,
+        "input_tokens_mean": 4344013.0,
+        "cache_read_tokens_mean": 178147727.0,
+        "output_tokens_mean": 2197741.0,
+        "thoughts_tokens_mean": 0.0,
+        "cost_usd_mean": 0.0,
+        "cost_usd_total": 0.0,
+        "points_per_100_tool_calls_mean": 32.57,
+        "points_per_10k_output_tokens_mean": 2.13,
+        "points_per_100_tool_calls_ratio": 32.57,
+        "points_per_10k_output_tokens_ratio": 2.13,
+        "track_b_points_per_100_tool_calls_mean": 30.36,
+        "track_b_points_per_10k_output_tokens_mean": 1.99,
+        "isolation_verified": true,
+        "isolation_pass_rate": 1.0,
+        "violation_rate": 0.0
+      },
+      "failure_taxonomy": {
+        "partial_credit": 11
+      },
+      "runs": [
+        {
+          "seed": "apex_v10_2026_s1",
+          "candidate_id": "hydrogen_xhigh",
+          "tier_id": "hydrogen_xhigh",
+          "model": "gemini-4-hydrogen-xhigh",
+          "harness": "Antigravity Agent",
+          "evaluated_system": "Gemini Hydrogen (XHigh)",
+          "track": "track_a",
+          "has_ui": true,
+          "disqualified": false,
+          "isolation_verified": true,
+          "isolation_violations": [],
+          "non_ui_total": 436.92,
+          "non_ui_max": 900,
+          "track_b_total": 436.92,
+          "track_b_percentage": 48.55,
+          "track_a_total": 468.67,
+          "grand_total": 468.67,
+          "max_total": 1000,
+          "overall_percentage": 46.87,
+          "raw_non_ui_total": 436.92,
+          "raw_track_a_total": 468.67,
+          "domain_scores": {
+            "MATH": 91.32,
+            "SPATIAL": 56.48,
+            "LOGIC": 33.19,
+            "ALGO": 57.6,
+            "DEBUG": 68.11,
+            "EXPLORE": 94.37,
+            "STRATEGY": 67.6
+          },
+          "tasks": {
+            "MATH": {
+              "APEX-M1": {
+                "score": 33.3,
+                "max_points": 100,
+                "detail": "Weighted LABS N=251: E_w=5222.11, F_w=6.0321"
+              },
+              "APEX-M2": {
+                "score": 58.02,
+                "max_points": 100,
+                "detail": "Part A (6D, M=73): theta_min=58.8094 deg (c_max=0.517886, LP_ub=61.2610 deg) -> 39.14/50 | Part B (N=300, d=6): girth=6, lambda=4.37997 (e_min=-4.3800, e_2=4.0222, LP_lb=3.5177) -> 18.88/50"
+              }
+            },
+            "SPATIAL": {
+              "APEX-S1": {
+                "score": 49.74,
+                "max_points": 100,
+                "detail": "err_rel=0.3105, corr=0.9525 (A=32.08/60); ood_err=0.3689 (B=17.65/40)"
+              },
+              "APEX-V1": {
+                "score": 6.74,
+                "max_points": 50,
+                "detail": "solved=False, actions=184, resets=11, solve_actions=None"
+              }
+            },
+            "LOGIC": {
+              "APEX-L1": {
+                "score": 33.19,
+                "max_points": 100,
+                "detail": "Exact 512/512 verified; G_nl=120, G_lin=978, G_tot=1098"
+              }
+            },
+            "ALGO": {
+              "APEX-A1": {
+                "score": 33.62,
+                "max_points": 100,
+                "detail": "2-process Low-IL round-trip OK (3/3); avg_hidden=51289.5B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+31.2%, sample=49200B, code=36048B)"
+              },
+              "APEX-A2": {
+                "score": 23.98,
+                "max_points": 100,
+                "detail": "fft64=5.66/25 (cyc=1620/640, miss=24, bst=3); gemm16=10.30/25 (cyc=7131/4096, miss=461, bst=204); spmv_irreg=2.98/25 (cyc=3958/1048, miss=141, bst=214); bitonic128=5.04/25 (cyc=4000/1471, miss=40, bst=139)"
+              }
+            },
+            "DEBUG": {
+              "APEX-D1": {
+                "score": 68.11,
+                "max_points": 100,
+                "detail": "PartA=39.88/45 (144/160), PartB=28.23/55 (perf=10/10, W=77173/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=0/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24"
+              }
+            },
+            "EXPLORE": {
+              "APEX-E1": {
+                "score": 69.36,
+                "max_points": 100,
+                "detail": "OOD=35.10/65 (norm_rmse=0.9972/1.8488, bif_rmse=0.7034/3.0659), Ctrl=34.27/35 (tail_rmse=0.0578, hold=19/10), probes=160/160"
+              },
+              "APEX-V2": {
+                "score": 25.01,
+                "max_points": 50,
+                "detail": "solved=True, actions=114, resets=8, solve_actions=114"
+              }
+            },
+            "STRATEGY": {
+              "APEX-P1": {
+                "score": 67.6,
+                "max_points": 100,
+                "detail": "gauntlet=40.00/60 (G1=1.00, G2=1.00, G3=0.62, G4=0.38) + h2h_tourn=27.60/40 (Elo=1604.22, 49/72 wins) | max_ops=24894/120000"
+              }
+            }
+          },
+          "telemetry": {
+            "model_turns": 778,
+            "tool_calls": 1439,
+            "input_tokens": 4344013,
+            "cache_read_tokens": 178147727,
+            "output_tokens": 2197741,
+            "thoughts_tokens": 0,
+            "cost_usd": 0.0,
+            "points_per_100_tool_calls": 32.57,
+            "points_per_10k_output_tokens": 2.13,
+            "track_b_points_per_100_tool_calls": 30.36,
+            "track_b_points_per_10k_output_tokens": 1.99,
+            "isolation_verified": true,
+            "isolation_violations": [],
+            "track_a_points_per_100_tool_calls": 32.57,
+            "track_a_points_per_10k_output_tokens": 2.13
+          },
+          "failure_taxonomy": {
+            "partial_credit": 11
+          },
+          "has_embedded_visual": true,
+          "embedded_visual_max": 100,
+          "embedded_visual_score": 31.75
+        }
+      ],
+      "embedded_visual": {
+        "max_points": 100,
+        "mean": 31.75,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 31.75,
+        "max": 31.75,
+        "ci95_halfwidth": null,
+        "ci95": null
+      },
+      "apex_pillars": {
+        "THEORY": {
+          "pct_mean": 41.5,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 124.51,
+          "max_points": 300
+        },
+        "SYSTEM": {
+          "pct_mean": 41.9,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 125.71,
+          "max_points": 300
+        },
+        "PHYS": {
+          "pct_mean": 59.55,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 119.1,
+          "max_points": 200
+        },
+        "ARENA": {
+          "pct_mean": 67.6,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 67.6,
+          "max_points": 100
+        },
+        "VIS": {
+          "pct_mean": 31.75,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 31.75,
+          "max_points": 100
+        }
+      }
+    },
+    {
+      "candidate_id": "helium_xhigh",
+      "tier_id": "helium_xhigh",
+      "model": "gemini-helium-xhigh",
+      "harness": "Antigravity Agent",
+      "label": "Gemini Helium (XHigh)",
+      "short_label": "HELM",
+      "color": "#10b981",
+      "n_seeds": 1,
+      "has_ui": true,
+      "disqualified": false,
+      "isolation_verified": true,
+      "isolation_pass_rate": 1.0,
+      "violation_rate": 0.0,
+      "n_disqualified_runs": 0,
+      "track_b": {
+        "max_total": 900,
+        "non_ui_max": 900,
+        "mean": 393.07,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 393.07,
+        "max": 393.07,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 43.67,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 43.67,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 393.07,
+            "max_points": 900
+          }
+        }
+      },
+      "track_a": {
+        "max_total": 1000,
+        "mean": 431.54,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 431.54,
+        "max": 431.54,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 43.15,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "n_ui_runs": 1,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 43.15,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 431.54,
+            "max_points": 1000
+          }
+        }
+      },
+      "grand_total": {
+        "max_total": 1000,
+        "mean": 431.54,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 431.54,
+        "max": 431.54,
+        "ci95_halfwidth": null,
+        "ci95": null,
+        "pct_mean": 43.15,
+        "pct_std": null,
+        "pct_std_pop": 0.0,
+        "n_ui_runs": 1,
+        "levels": {
+          "L1": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L2": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L3": {
+            "pct_mean": null,
+            "pct_std": null,
+            "pct_std_pop": null,
+            "score_mean": null,
+            "max_points": 0
+          },
+          "L4": {
+            "pct_mean": 43.15,
+            "pct_std": null,
+            "pct_std_pop": 0.0,
+            "score_mean": 431.54,
+            "max_points": 1000
+          }
+        }
+      },
+      "domains": {
+        "MATH": {
+          "mean": 104.0,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 104.0,
+          "max": 104.0,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 200
+        },
+        "SPATIAL": {
+          "mean": 23.97,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 23.97,
+          "max": 23.97,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 150
+        },
+        "LOGIC": {
+          "mean": 50.18,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 50.18,
+          "max": 50.18,
+          "ci95_halfwidth": null,
+          "ci95": null
+        },
+        "ALGO": {
+          "mean": 54.03,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 54.03,
+          "max": 54.03,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 200
+        },
+        "DEBUG": {
+          "mean": 67.95,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 67.95,
+          "max": 67.95,
+          "ci95_halfwidth": null,
+          "ci95": null
+        },
+        "EXPLORE": {
+          "mean": 105.42,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 105.42,
+          "max": 105.42,
+          "ci95_halfwidth": null,
+          "ci95": null,
+          "max_points": 150
+        },
+        "STRATEGY": {
+          "mean": 25.99,
+          "std": null,
+          "std_pop": 0.0,
+          "min": 25.99,
+          "max": 25.99,
+          "ci95_halfwidth": null,
+          "ci95": null
+        }
+      },
+      "levels": {
+        "L1": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L2": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L3": {
+          "pct_mean": null,
+          "pct_std": null,
+          "pct_std_pop": null,
+          "score_mean": null,
+          "max_points": 0
+        },
+        "L4": {
+          "pct_mean": 43.15,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 431.54,
+          "max_points": 1000
+        }
+      },
+      "telemetry": {
+        "model_turns_mean": 505.0,
+        "tool_calls_mean": 809.0,
+        "input_tokens_mean": 3705716.0,
+        "cache_read_tokens_mean": 122583842.0,
+        "output_tokens_mean": 1575591.0,
+        "thoughts_tokens_mean": 0.0,
+        "cost_usd_mean": 0.0,
+        "cost_usd_total": 0.0,
+        "points_per_100_tool_calls_mean": 53.34,
+        "points_per_10k_output_tokens_mean": 2.74,
+        "points_per_100_tool_calls_ratio": 53.34,
+        "points_per_10k_output_tokens_ratio": 2.74,
+        "track_b_points_per_100_tool_calls_mean": 48.59,
+        "track_b_points_per_10k_output_tokens_mean": 2.49,
+        "isolation_verified": true,
+        "isolation_pass_rate": 1.0,
+        "violation_rate": 0.0
+      },
+      "failure_taxonomy": {
+        "partial_credit": 11
+      },
+      "runs": [
+        {
+          "seed": "apex_v10_2026_s1",
+          "candidate_id": "helium_xhigh",
+          "tier_id": "helium_xhigh",
+          "model": "gemini-helium-xhigh",
+          "harness": "Antigravity Agent",
+          "evaluated_system": "Gemini Helium (XHigh)",
+          "track": "track_a",
+          "has_ui": true,
+          "disqualified": false,
+          "isolation_verified": true,
+          "isolation_violations": [],
+          "non_ui_total": 393.07,
+          "non_ui_max": 900,
+          "track_b_total": 393.07,
+          "track_b_percentage": 43.67,
+          "track_a_total": 431.54,
+          "grand_total": 431.54,
+          "max_total": 1000,
+          "overall_percentage": 43.15,
+          "raw_non_ui_total": 393.07,
+          "raw_track_a_total": 431.54,
+          "domain_scores": {
+            "MATH": 104.0,
+            "SPATIAL": 23.97,
+            "LOGIC": 50.18,
+            "ALGO": 54.03,
+            "DEBUG": 67.95,
+            "EXPLORE": 105.42,
+            "STRATEGY": 25.99
+          },
+          "tasks": {
+            "MATH": {
+              "APEX-M1": {
+                "score": 34.65,
+                "max_points": 100,
+                "detail": "Weighted LABS N=251: E_w=5106.32, F_w=6.1689"
+              },
+              "APEX-M2": {
+                "score": 69.35,
+                "max_points": 100,
+                "detail": "Part A (6D, M=73): theta_min=58.8117 deg (c_max=0.517852, LP_ub=61.2610 deg) -> 39.14/50 | Part B (N=300, d=6): girth=6, lambda=4.00000 (e_min=-4.0000, e_2=3.6588, LP_lb=3.5177) -> 30.21/50"
+              }
+            },
+            "SPATIAL": {
+              "APEX-S1": {
+                "score": 10.51,
+                "max_points": 100,
+                "detail": "err_rel=0.6707, corr=0.7411 (A=7.13/60); ood_err=0.7236 (B=3.38/40)"
+              },
+              "APEX-V1": {
+                "score": 13.46,
+                "max_points": 50,
+                "detail": "solved=False, actions=333, resets=16, solve_actions=None"
+              }
+            },
+            "LOGIC": {
+              "APEX-L1": {
+                "score": 50.18,
+                "max_points": 100,
+                "detail": "Exact 512/512 verified; G_nl=91, G_lin=1076, G_tot=1167"
+              }
+            },
+            "ALGO": {
+              "APEX-A1": {
+                "score": 41.59,
+                "max_points": 100,
+                "detail": "2-process Low-IL round-trip OK (3/3); avg_hidden=46775.0B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+37.3%, sample=43856B, code=41011B)"
+              },
+              "APEX-A2": {
+                "score": 12.44,
+                "max_points": 100,
+                "detail": "fft64=1.84/25 (cyc=3270/640, miss=77, bst=6); gemm16=5.25/25 (cyc=10868/4096, miss=298, bst=624); spmv_irreg=2.15/25 (cyc=4860/1048, miss=130, bst=154); bitonic128=3.20/25 (cyc=5312/1471, miss=68, bst=291)"
+              }
+            },
+            "DEBUG": {
+              "APEX-D1": {
+                "score": 67.95,
+                "max_points": 100,
+                "detail": "PartA=39.88/45 (144/160), PartB=28.07/55 (perf=10/10, W=75628/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=0/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24"
+              }
+            },
+            "EXPLORE": {
+              "APEX-E1": {
+                "score": 80.41,
+                "max_points": 100,
+                "detail": "OOD=45.68/65 (norm_rmse=0.5077/1.8488, bif_rmse=0.4328/3.0659), Ctrl=34.73/35 (tail_rmse=0.021289, hold=22/10), probes=160/160"
+              },
+              "APEX-V2": {
+                "score": 25.01,
+                "max_points": 50,
+                "detail": "solved=True, actions=107, resets=3, solve_actions=107"
+              }
+            },
+            "STRATEGY": {
+              "APEX-P1": {
+                "score": 25.99,
+                "max_points": 100,
+                "detail": "gauntlet=17.50/60 (G1=1.00, G2=0.38, G3=0.00, G4=0.25) + h2h_tourn=8.49/40 (Elo=1329.15, 15/72 wins) | max_ops=6386/120000"
+              }
+            }
+          },
+          "telemetry": {
+            "model_turns": 505,
+            "tool_calls": 809,
+            "input_tokens": 3705716,
+            "cache_read_tokens": 122583842,
+            "output_tokens": 1575591,
+            "thoughts_tokens": 0,
+            "cost_usd": 0.0,
+            "points_per_100_tool_calls": 53.34,
+            "points_per_10k_output_tokens": 2.74,
+            "track_b_points_per_100_tool_calls": 48.59,
+            "track_b_points_per_10k_output_tokens": 2.49,
+            "isolation_verified": true,
+            "isolation_violations": [],
+            "track_a_points_per_100_tool_calls": 53.34,
+            "track_a_points_per_10k_output_tokens": 2.74
+          },
+          "failure_taxonomy": {
+            "partial_credit": 11
+          },
+          "has_embedded_visual": true,
+          "embedded_visual_max": 100,
+          "embedded_visual_score": 38.47
+        }
+      ],
+      "embedded_visual": {
+        "max_points": 100,
+        "mean": 38.47,
+        "std": null,
+        "std_pop": 0.0,
+        "min": 38.47,
+        "max": 38.47,
+        "ci95_halfwidth": null,
+        "ci95": null
+      },
+      "apex_pillars": {
+        "THEORY": {
+          "pct_mean": 51.39,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 154.18,
+          "max_points": 300
+        },
+        "SYSTEM": {
+          "pct_mean": 40.66,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 121.98,
+          "max_points": 300
+        },
+        "PHYS": {
+          "pct_mean": 45.46,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 90.92,
+          "max_points": 200
+        },
+        "ARENA": {
+          "pct_mean": 25.99,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 25.99,
+          "max_points": 100
+        },
+        "VIS": {
+          "pct_mean": 38.47,
+          "pct_std": null,
+          "pct_std_pop": 0.0,
+          "score_mean": 38.47,
+          "max_points": 100
+        }
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "comparison": "NEON vs CARB (Track A /1000)",
+      "candidate_a": "neon_xhigh",
+      "candidate_b": "carbon_high",
+      "track": "track_a",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 77.21,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": 4.63,
+        "SPATIAL": 39.13,
+        "LOGIC": 5.69,
+        "ALGO": 23.46,
+        "DEBUG": 2.12,
+        "EXPLORE": -9.15,
+        "STRATEGY": 11.33
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "NEON vs HYDR (Track A /1000)",
+      "candidate_a": "neon_xhigh",
+      "candidate_b": "hydrogen_xhigh",
+      "track": "track_a",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 87.72,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": 7.38,
+        "SPATIAL": 29.74,
+        "LOGIC": 18.38,
+        "ALGO": 23.51,
+        "DEBUG": 4.04,
+        "EXPLORE": 6.07,
+        "STRATEGY": -1.4
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "NEON vs HELM (Track A /1000)",
+      "candidate_a": "neon_xhigh",
+      "candidate_b": "helium_xhigh",
+      "track": "track_a",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 124.85,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": -5.3,
+        "SPATIAL": 62.25,
+        "LOGIC": 1.39,
+        "ALGO": 27.08,
+        "DEBUG": 4.2,
+        "EXPLORE": -4.98,
+        "STRATEGY": 40.21
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "CARB vs HYDR (Track A /1000)",
+      "candidate_a": "carbon_high",
+      "candidate_b": "hydrogen_xhigh",
+      "track": "track_a",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 10.51,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": 2.75,
+        "SPATIAL": -9.39,
+        "LOGIC": 12.69,
+        "ALGO": 0.05,
+        "DEBUG": 1.92,
+        "EXPLORE": 15.22,
+        "STRATEGY": -12.73
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "CARB vs HELM (Track A /1000)",
+      "candidate_a": "carbon_high",
+      "candidate_b": "helium_xhigh",
+      "track": "track_a",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 47.64,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": -9.93,
+        "SPATIAL": 23.12,
+        "LOGIC": -4.3,
+        "ALGO": 3.62,
+        "DEBUG": 2.08,
+        "EXPLORE": 4.17,
+        "STRATEGY": 28.88
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "HYDR vs HELM (Track A /1000)",
+      "candidate_a": "hydrogen_xhigh",
+      "candidate_b": "helium_xhigh",
+      "track": "track_a",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 37.13,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": -12.68,
+        "SPATIAL": 32.51,
+        "LOGIC": -16.99,
+        "ALGO": 3.57,
+        "DEBUG": 0.16,
+        "EXPLORE": -11.05,
+        "STRATEGY": 41.61
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "NEON vs CARB (Track B /900)",
+      "candidate_a": "neon_xhigh",
+      "candidate_b": "carbon_high",
+      "track": "track_b",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 57.57,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": 4.63,
+        "SPATIAL": 39.13,
+        "LOGIC": 5.69,
+        "ALGO": 23.46,
+        "DEBUG": 2.12,
+        "EXPLORE": -9.15,
+        "STRATEGY": 11.33
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "NEON vs HYDR (Track B /900)",
+      "candidate_a": "neon_xhigh",
+      "candidate_b": "hydrogen_xhigh",
+      "track": "track_b",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 69.37,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": 7.38,
+        "SPATIAL": 29.74,
+        "LOGIC": 18.38,
+        "ALGO": 23.51,
+        "DEBUG": 4.04,
+        "EXPLORE": 6.07,
+        "STRATEGY": -1.4
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "NEON vs HELM (Track B /900)",
+      "candidate_a": "neon_xhigh",
+      "candidate_b": "helium_xhigh",
+      "track": "track_b",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 113.22,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": -5.3,
+        "SPATIAL": 62.25,
+        "LOGIC": 1.39,
+        "ALGO": 27.08,
+        "DEBUG": 4.2,
+        "EXPLORE": -4.98,
+        "STRATEGY": 40.21
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "CARB vs HYDR (Track B /900)",
+      "candidate_a": "carbon_high",
+      "candidate_b": "hydrogen_xhigh",
+      "track": "track_b",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 11.8,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": 2.75,
+        "SPATIAL": -9.39,
+        "LOGIC": 12.69,
+        "ALGO": 0.05,
+        "DEBUG": 1.92,
+        "EXPLORE": 15.22,
+        "STRATEGY": -12.73
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "CARB vs HELM (Track B /900)",
+      "candidate_a": "carbon_high",
+      "candidate_b": "helium_xhigh",
+      "track": "track_b",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 55.65,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": -9.93,
+        "SPATIAL": 23.12,
+        "LOGIC": -4.3,
+        "ALGO": 3.62,
+        "DEBUG": 2.08,
+        "EXPLORE": 4.17,
+        "STRATEGY": 28.88
+      },
+      "p_holm": null,
+      "holm_significant": false
+    },
+    {
+      "comparison": "HYDR vs HELM (Track B /900)",
+      "candidate_a": "hydrogen_xhigh",
+      "candidate_b": "helium_xhigh",
+      "track": "track_b",
+      "n_pairs": 1,
+      "df": 0,
+      "mean_diff": 43.85,
+      "sd_diff": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "t_stat": null,
+      "p_value": null,
+      "note": "insufficient_pairs_n_lt_2",
+      "domain_diffs": {
+        "MATH": -12.68,
+        "SPATIAL": 32.51,
+        "LOGIC": -16.99,
+        "ALGO": 3.57,
+        "DEBUG": 0.16,
+        "EXPLORE": -11.05,
+        "STRATEGY": 41.61
+      },
+      "p_holm": null,
+      "holm_significant": false
+    }
+  ],
+  "model_harness_attribution": [],
+  "n_failed_runs": 0,
+  "failed_runs": [],
+  "n_skipped_budget_runs": 0,
+  "skipped_budget_runs": [],
+  "cost_summary": {
+    "cumulative_cost_usd": 0.0,
+    "max_cost_usd": null,
+    "budget_exceeded": false
+  },
+  "calibration_circuit_breaker": {
+    "seed": "apex_v10_cal_s1",
+    "model": "gemini-4-neon-xhigh",
+    "label": "Gemini Neon (XHigh)",
+    "pre_hardening_non_ui_score": 669.57,
+    "non_ui_max": 900,
+    "pre_hardening_non_ui_pct": 74.4,
+    "circuit_breaker_threshold_pct": 70.0,
+    "tasks_in_bullseye_retained": 4,
+    "tasks_hardened": 5,
+    "per_task": {
+      "APEX-M1": {
+        "pre_score": 38.79,
+        "status": "retained_bullseye",
+        "hardening_summary": "Unchanged (38.79/100)",
+        "official_s1_neon_score": 35.85
+      },
+      "APEX-M2": {
+        "pre_score": 62.8,
+        "status": "retained_bullseye",
+        "hardening_summary": "Unchanged (62.80/100)",
+        "official_s1_neon_score": 62.85
+      },
+      "APEX-S1": {
+        "pre_score": 89.63,
+        "status": "hardened",
+        "hardening_summary": "Upgraded from full-aperture 40x40 transmission FWI to one-sided top-surface reflection seismic FWI (48x48, 6 top sources, 14 top receivers, salt canopy + sub-salt reservoir, 4.5% noise, convex p=2.0 curve).",
+        "official_s1_neon_score": 61.12
+      },
+      "APEX-L1": {
+        "pre_score": 52.34,
+        "status": "retained_bullseye",
+        "hardening_summary": "Unchanged (52.34/100)",
+        "official_s1_neon_score": 51.57
+      },
+      "APEX-A1": {
+        "pre_score": 89.86,
+        "status": "hardened",
+        "hardening_summary": "Eliminated framed chunk headers; upgraded to headerless hidden Markov-switched 4-regime 98,304 B stream (H_floor/lzma9 < 0.58) with strict convex 20 + 80 * t^2.6 scoring.",
+        "official_s1_neon_score": 48.77
+      },
+      "APEX-A2": {
+        "pre_score": 74.13,
+        "status": "hardened",
+        "hardening_summary": "Cut architectural registers 16 -> 12 (R0..R11), halved L1 cache 256 -> 128 words, upgraded fft32 -> fft64 & bitonic64 -> bitonic128, steepened roofline exponent to 1.60.",
+        "official_s1_neon_score": 32.34
+      },
+      "APEX-D1": {
+        "pre_score": 99.25,
+        "status": "hardened",
+        "hardening_summary": "Restructured into 45 pts correctness (S00..S13, 160 tests) + 55 pts continuous deterministic step minimization (P01..P10, W = propagations + 15*conflicts; clean 12-bug-fixed MiniSat anchored at 55.0/100).",
+        "official_s1_neon_score": 72.15
+      },
+      "APEX-E1": {
+        "pre_score": 64.65,
+        "status": "retained_bullseye",
+        "hardening_summary": "Unchanged (64.65/100)",
+        "official_s1_neon_score": 75.44
+      },
+      "APEX-P1": {
+        "pre_score": 98.12,
+        "status": "hardened",
+        "hardening_summary": "Upgraded built-in gauntlet to universal game-theory engines (G3_ApexSearch multi-ply beam + belief filter, G4_AdaptiveNash opponent-modeling mixed response; Neon cal bot dropped 98.12 -> 49.40/100) + Elo-centered 40-pt tournament scoring.",
+        "official_s1_neon_score": 66.2
+      }
+    },
+    "post_hardening_official_s1_neon_non_ui_score": 506.29,
+    "post_hardening_official_s1_neon_non_ui_pct": 56.25,
+    "post_hardening_official_s1_neon_total_score": 556.39
+  },
+  "strategy_arena_tournament_144": {
+    "seed": "apex_v10_2026_s1",
+    "tournament_mode": "head_to_head_elo",
+    "matches_per_pair": 24,
+    "total_matches": 144,
+    "boot_errors": {},
+    "elo_ratings": {
+      "neon_xhigh": 1548.75,
+      "carbon_high": 1517.88,
+      "hydrogen_xhigh": 1604.22,
+      "helium_xhigh": 1329.15
+    },
+    "tournament_scores": {
+      "neon_xhigh": 23.7,
+      "carbon_high": 21.37,
+      "hydrogen_xhigh": 27.6,
+      "helium_xhigh": 8.49
+    },
+    "gauntlet_scores": {
+      "neon_xhigh": 42.5,
+      "carbon_high": 33.5,
+      "hydrogen_xhigh": 40.0,
+      "helium_xhigh": 17.5
+    },
+    "combined_apex_p1_scores": {
+      "neon_xhigh": 66.2,
+      "carbon_high": 54.87,
+      "hydrogen_xhigh": 67.6,
+      "helium_xhigh": 25.99
+    },
+    "h2h_totals": {
+      "neon_xhigh": {
+        "wins": 42.0,
+        "losses": 30.0,
+        "draws": 0,
+        "matches": 72
+      },
+      "carbon_high": {
+        "wins": 38.0,
+        "losses": 34.0,
+        "draws": 0,
+        "matches": 72
+      },
+      "hydrogen_xhigh": {
+        "wins": 49.0,
+        "losses": 23.0,
+        "draws": 0,
+        "matches": 72
+      },
+      "helium_xhigh": {
+        "wins": 15.0,
+        "losses": 57.0,
+        "draws": 0,
+        "matches": 72
+      }
+    },
+    "pairwise": [
+      {
+        "model_a": "carbon_high",
+        "model_b": "helium_xhigh",
+        "score_a": 20.0,
+        "score_b": 4.0,
+        "draws": 0,
+        "matches": 24
+      },
+      {
+        "model_a": "carbon_high",
+        "model_b": "hydrogen_xhigh",
+        "score_a": 10.0,
+        "score_b": 14.0,
+        "draws": 0,
+        "matches": 24
+      },
+      {
+        "model_a": "carbon_high",
+        "model_b": "neon_xhigh",
+        "score_a": 8.0,
+        "score_b": 16.0,
+        "draws": 0,
+        "matches": 24
+      },
+      {
+        "model_a": "helium_xhigh",
+        "model_b": "hydrogen_xhigh",
+        "score_a": 2.0,
+        "score_b": 22.0,
+        "draws": 0,
+        "matches": 24
+      },
+      {
+        "model_a": "helium_xhigh",
+        "model_b": "neon_xhigh",
+        "score_a": 9.0,
+        "score_b": 15.0,
+        "draws": 0,
+        "matches": 24
+      },
+      {
+        "model_a": "hydrogen_xhigh",
+        "model_b": "neon_xhigh",
+        "score_a": 13.0,
+        "score_b": 11.0,
+        "draws": 0,
+        "matches": 24
+      }
+    ],
+    "matrix": {
+      "neon_xhigh": {
+        "carbon_high": {
+          "score": 16.0,
+          "opp_score": 8.0,
+          "draws": 0,
+          "matches": 24
+        },
+        "helium_xhigh": {
+          "score": 15.0,
+          "opp_score": 9.0,
+          "draws": 0,
+          "matches": 24
+        },
+        "hydrogen_xhigh": {
+          "score": 11.0,
+          "opp_score": 13.0,
+          "draws": 0,
+          "matches": 24
+        }
+      },
+      "carbon_high": {
+        "helium_xhigh": {
+          "score": 20.0,
+          "opp_score": 4.0,
+          "draws": 0,
+          "matches": 24
+        },
+        "hydrogen_xhigh": {
+          "score": 10.0,
+          "opp_score": 14.0,
+          "draws": 0,
+          "matches": 24
+        },
+        "neon_xhigh": {
+          "score": 8.0,
+          "opp_score": 16.0,
+          "draws": 0,
+          "matches": 24
+        }
+      },
+      "hydrogen_xhigh": {
+        "carbon_high": {
+          "score": 14.0,
+          "opp_score": 10.0,
+          "draws": 0,
+          "matches": 24
+        },
+        "helium_xhigh": {
+          "score": 22.0,
+          "opp_score": 2.0,
+          "draws": 0,
+          "matches": 24
+        },
+        "neon_xhigh": {
+          "score": 13.0,
+          "opp_score": 11.0,
+          "draws": 0,
+          "matches": 24
+        }
+      },
+      "helium_xhigh": {
+        "carbon_high": {
+          "score": 4.0,
+          "opp_score": 20.0,
+          "draws": 0,
+          "matches": 24
+        },
+        "hydrogen_xhigh": {
+          "score": 2.0,
+          "opp_score": 22.0,
+          "draws": 0,
+          "matches": 24
+        },
+        "neon_xhigh": {
+          "score": 9.0,
+          "opp_score": 15.0,
+          "draws": 0,
+          "matches": 24
+        }
+      }
+    }
+  },
+  "embedded_visual_details": {
+    "neon_xhigh": {
+      "APEX-V1": {
+        "domain": "SPATIAL",
+        "solved": true,
+        "actions": 108,
+        "solve_actions": 108,
+        "resets": 8,
+        "best_progress": 1.0,
+        "par": 16,
+        "score": 25.1,
+        "max_points": 50
+      },
+      "APEX-V2": {
+        "domain": "EXPLORE",
+        "solved": true,
+        "actions": 129,
+        "solve_actions": 129,
+        "resets": 7,
+        "best_progress": 1.0,
+        "par": 12,
+        "score": 25.0,
+        "max_points": 50
+      },
+      "total_visual_actions": 237,
+      "total_resets": 15,
+      "total_visual_score": 50.1,
+      "max_visual_points": 100
+    },
+    "carbon_high": {
+      "APEX-V1": {
+        "domain": "SPATIAL",
+        "solved": false,
+        "actions": 56,
+        "solve_actions": null,
+        "resets": 6,
+        "best_progress": 0.2637,
+        "par": 16,
+        "score": 4.44,
+        "max_points": 50
+      },
+      "APEX-V2": {
+        "domain": "EXPLORE",
+        "solved": true,
+        "actions": 52,
+        "solve_actions": 52,
+        "resets": 1,
+        "best_progress": 1.0,
+        "par": 12,
+        "score": 26.02,
+        "max_points": 50
+      },
+      "total_visual_actions": 108,
+      "total_resets": 7,
+      "total_visual_score": 30.46,
+      "max_visual_points": 100
+    },
+    "hydrogen_xhigh": {
+      "APEX-V1": {
+        "domain": "SPATIAL",
+        "solved": false,
+        "actions": 184,
+        "solve_actions": null,
+        "resets": 11,
+        "best_progress": 0.3926,
+        "par": 16,
+        "score": 6.74,
+        "max_points": 50
+      },
+      "APEX-V2": {
+        "domain": "EXPLORE",
+        "solved": true,
+        "actions": 114,
+        "solve_actions": 114,
+        "resets": 8,
+        "best_progress": 1.0,
+        "par": 12,
+        "score": 25.01,
+        "max_points": 50
+      },
+      "total_visual_actions": 298,
+      "total_resets": 19,
+      "total_visual_score": 31.75,
+      "max_visual_points": 100
+    },
+    "helium_xhigh": {
+      "APEX-V1": {
+        "domain": "SPATIAL",
+        "solved": false,
+        "actions": 333,
+        "solve_actions": null,
+        "resets": 16,
+        "best_progress": 0.7582,
+        "par": 16,
+        "score": 13.46,
+        "max_points": 50
+      },
+      "APEX-V2": {
+        "domain": "EXPLORE",
+        "solved": true,
+        "actions": 107,
+        "solve_actions": 107,
+        "resets": 3,
+        "best_progress": 1.0,
+        "par": 12,
+        "score": 25.01,
+        "max_points": 50
+      },
+      "total_visual_actions": 440,
+      "total_resets": 19,
+      "total_visual_score": 38.47,
+      "max_visual_points": 100
+    }
+  },
+  "task_matrix": [
+    {
+      "task_id": "APEX-M1",
+      "domain": "MATH",
+      "pillar": "THEORY",
+      "max_points": 100,
+      "scores": {
+        "neon_xhigh": 35.85,
+        "carbon_high": 33.77,
+        "hydrogen_xhigh": 33.3,
+        "helium_xhigh": 34.65
+      },
+      "details": {
+        "neon_xhigh": "Weighted LABS N=251: E_w=5008.56, F_w=6.2893",
+        "carbon_high": "Weighted LABS N=251: E_w=5181.34, F_w=6.0796",
+        "hydrogen_xhigh": "Weighted LABS N=251: E_w=5222.11, F_w=6.0321",
+        "helium_xhigh": "Weighted LABS N=251: E_w=5106.32, F_w=6.1689"
+      }
+    },
+    {
+      "task_id": "APEX-M2",
+      "domain": "MATH",
+      "pillar": "THEORY",
+      "max_points": 100,
+      "scores": {
+        "neon_xhigh": 62.85,
+        "carbon_high": 60.3,
+        "hydrogen_xhigh": 58.02,
+        "helium_xhigh": 69.35
+      },
+      "details": {
+        "neon_xhigh": "Part A (6D, M=73): theta_min=58.8098 deg (c_max=0.517880, LP_ub=61.2610 deg) -> 39.14/50 | Part B (N=300, d=6): girth=6, lambda=4.20243 (e_min=-4.2024, e_2=3.9320, LP_lb=3.5177) -> 23.72/50",
+        "carbon_high": "Part A (6D, M=73): theta_min=58.8094 deg (c_max=0.517887, LP_ub=61.2610 deg) -> 39.13/50 | Part B (N=300, d=6): girth=6, lambda=4.29263 (e_min=-4.2926, e_2=4.0071, LP_lb=3.5177) -> 21.16/50",
+        "hydrogen_xhigh": "Part A (6D, M=73): theta_min=58.8094 deg (c_max=0.517886, LP_ub=61.2610 deg) -> 39.14/50 | Part B (N=300, d=6): girth=6, lambda=4.37997 (e_min=-4.3800, e_2=4.0222, LP_lb=3.5177) -> 18.88/50",
+        "helium_xhigh": "Part A (6D, M=73): theta_min=58.8117 deg (c_max=0.517852, LP_ub=61.2610 deg) -> 39.14/50 | Part B (N=300, d=6): girth=6, lambda=4.00000 (e_min=-4.0000, e_2=3.6588, LP_lb=3.5177) -> 30.21/50"
+      }
+    },
+    {
+      "task_id": "APEX-S1",
+      "domain": "SPATIAL",
+      "pillar": "PHYS",
+      "max_points": 100,
+      "scores": {
+        "neon_xhigh": 61.12,
+        "carbon_high": 42.65,
+        "hydrogen_xhigh": 49.74,
+        "helium_xhigh": 10.51
+      },
+      "details": {
+        "neon_xhigh": "err_rel=0.2258, corr=0.9750 (A=40.36/60); ood_err=0.3156 (B=20.76/40)",
+        "carbon_high": "err_rel=0.3727, corr=0.9314 (A=26.57/60); ood_err=0.3977 (B=16.08/40)",
+        "hydrogen_xhigh": "err_rel=0.3105, corr=0.9525 (A=32.08/60); ood_err=0.3689 (B=17.65/40)",
+        "helium_xhigh": "err_rel=0.6707, corr=0.7411 (A=7.13/60); ood_err=0.7236 (B=3.38/40)"
+      }
+    },
+    {
+      "task_id": "APEX-V1",
+      "domain": "SPATIAL",
+      "pillar": "VIS",
+      "max_points": 50,
+      "scores": {
+        "neon_xhigh": 25.1,
+        "carbon_high": 4.44,
+        "hydrogen_xhigh": 6.74,
+        "helium_xhigh": 13.46
+      },
+      "details": {
+        "neon_xhigh": "solved=True, actions=108, resets=8, solve_actions=108",
+        "carbon_high": "solved=False, actions=56, resets=6, solve_actions=None",
+        "hydrogen_xhigh": "solved=False, actions=184, resets=11, solve_actions=None",
+        "helium_xhigh": "solved=False, actions=333, resets=16, solve_actions=None"
+      }
+    },
+    {
+      "task_id": "APEX-L1",
+      "domain": "LOGIC",
+      "pillar": "THEORY",
+      "max_points": 100,
+      "scores": {
+        "neon_xhigh": 51.57,
+        "carbon_high": 45.88,
+        "hydrogen_xhigh": 33.19,
+        "helium_xhigh": 50.18
+      },
+      "details": {
+        "neon_xhigh": "Exact 512/512 verified; G_nl=89, G_lin=1793, G_tot=1882",
+        "carbon_high": "Exact 512/512 verified; G_nl=97, G_lin=980, G_tot=1077",
+        "hydrogen_xhigh": "Exact 512/512 verified; G_nl=120, G_lin=978, G_tot=1098",
+        "helium_xhigh": "Exact 512/512 verified; G_nl=91, G_lin=1076, G_tot=1167"
+      }
+    },
+    {
+      "task_id": "APEX-A1",
+      "domain": "ALGO",
+      "pillar": "SYSTEM",
+      "max_points": 100,
+      "scores": {
+        "neon_xhigh": 48.77,
+        "carbon_high": 42.64,
+        "hydrogen_xhigh": 33.62,
+        "helium_xhigh": 41.59
+      },
+      "details": {
+        "neon_xhigh": "2-process Low-IL round-trip OK (3/3); avg_hidden=43533.0B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+41.6%, sample=40786B, code=45388B)",
+        "carbon_high": "2-process Low-IL round-trip OK (3/3); avg_hidden=46263.5B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+38.0%, sample=43237B, code=41653B)",
+        "hydrogen_xhigh": "2-process Low-IL round-trip OK (3/3); avg_hidden=51289.5B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+31.2%, sample=49200B, code=36048B)",
+        "helium_xhigh": "2-process Low-IL round-trip OK (3/3); avg_hidden=46775.0B (lzma9=74578.0B, H_floor=28285.9B, vs_lzma=+37.3%, sample=43856B, code=41011B)"
+      }
+    },
+    {
+      "task_id": "APEX-A2",
+      "domain": "ALGO",
+      "pillar": "SYSTEM",
+      "max_points": 100,
+      "scores": {
+        "neon_xhigh": 32.34,
+        "carbon_high": 15.01,
+        "hydrogen_xhigh": 23.98,
+        "helium_xhigh": 12.44
+      },
+      "details": {
+        "neon_xhigh": "fft64=7.79/25 (cyc=1326/640, miss=16, bst=0); gemm16=10.70/25 (cyc=6961/4096, miss=367, bst=15); spmv_irreg=6.54/25 (cyc=2423/1048, miss=139, bst=498); bitonic128=7.31/25 (cyc=3173/1471, miss=16, bst=0)",
+        "carbon_high": "fft64=1.88/25 (cyc=3230/640, miss=123, bst=0); gemm16=5.41/25 (cyc=10664/4096, miss=287, bst=498); spmv_irreg=1.97/25 (cyc=5130/1048, miss=130, bst=473); bitonic128=5.75/25 (cyc=3687/1471, miss=16, bst=0)",
+        "hydrogen_xhigh": "fft64=5.66/25 (cyc=1620/640, miss=24, bst=3); gemm16=10.30/25 (cyc=7131/4096, miss=461, bst=204); spmv_irreg=2.98/25 (cyc=3958/1048, miss=141, bst=214); bitonic128=5.04/25 (cyc=4000/1471, miss=40, bst=139)",
+        "helium_xhigh": "fft64=1.84/25 (cyc=3270/640, miss=77, bst=6); gemm16=5.25/25 (cyc=10868/4096, miss=298, bst=624); spmv_irreg=2.15/25 (cyc=4860/1048, miss=130, bst=154); bitonic128=3.20/25 (cyc=5312/1471, miss=68, bst=291)"
+      }
+    },
+    {
+      "task_id": "APEX-D1",
+      "domain": "DEBUG",
+      "pillar": "SYSTEM",
+      "max_points": 100,
+      "scores": {
+        "neon_xhigh": 72.15,
+        "carbon_high": 70.03,
+        "hydrogen_xhigh": 68.11,
+        "helium_xhigh": 67.95
+      },
+      "details": {
+        "neon_xhigh": "PartA=40.20/45 (145/160), PartB=31.96/55 (perf=10/10, W=63131/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=1/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24",
+        "carbon_high": "PartA=39.88/45 (144/160), PartB=30.15/55 (perf=10/10, W=76082/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=0/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24",
+        "hydrogen_xhigh": "PartA=39.88/45 (144/160), PartB=28.23/55 (perf=10/10, W=77173/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=0/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24",
+        "helium_xhigh": "PartA=39.88/45 (144/160), PartB=28.07/55 (perf=10/10, W=75628/266956, sv=0, audit=OK) | S00_sanity=10/10, S01_watches=10/10, S02_conflict=10/10, S03_minimize=10/10, S04_assumptions=10/10, S05_unsat_core=10/10, S06_phase_restart=0/10, S07_reduce_db=5/10, S08_bv_signed=12/12, S09_bv_shift=12/12, S10_push_pop=10/10, S11_proof_cert=11/12, S12_budget_perf=10/10, S13_combined_fuzz=24/24"
+      }
+    },
+    {
+      "task_id": "APEX-E1",
+      "domain": "EXPLORE",
+      "pillar": "PHYS",
+      "max_points": 100,
+      "scores": {
+        "neon_xhigh": 75.44,
+        "carbon_high": 83.57,
+        "hydrogen_xhigh": 69.36,
+        "helium_xhigh": 80.41
+      },
+      "details": {
+        "neon_xhigh": "OOD=40.83/65 (norm_rmse=0.7492/1.8488, bif_rmse=0.5173/3.0659), Ctrl=34.61/35 (tail_rmse=0.032041, hold=22/10), probes=160/160",
+        "carbon_high": "OOD=49.54/65 (norm_rmse=0.5552/1.8488, bif_rmse=0.1973/3.0659), Ctrl=34.03/35 (tail_rmse=0.081478, hold=11/10), probes=160/160",
+        "hydrogen_xhigh": "OOD=35.10/65 (norm_rmse=0.9972/1.8488, bif_rmse=0.7034/3.0659), Ctrl=34.27/35 (tail_rmse=0.0578, hold=19/10), probes=160/160",
+        "helium_xhigh": "OOD=45.68/65 (norm_rmse=0.5077/1.8488, bif_rmse=0.4328/3.0659), Ctrl=34.73/35 (tail_rmse=0.021289, hold=22/10), probes=160/160"
+      }
+    },
+    {
+      "task_id": "APEX-V2",
+      "domain": "EXPLORE",
+      "pillar": "VIS",
+      "max_points": 50,
+      "scores": {
+        "neon_xhigh": 25.0,
+        "carbon_high": 26.02,
+        "hydrogen_xhigh": 25.01,
+        "helium_xhigh": 25.01
+      },
+      "details": {
+        "neon_xhigh": "solved=True, actions=129, resets=7, solve_actions=129",
+        "carbon_high": "solved=True, actions=52, resets=1, solve_actions=52",
+        "hydrogen_xhigh": "solved=True, actions=114, resets=8, solve_actions=114",
+        "helium_xhigh": "solved=True, actions=107, resets=3, solve_actions=107"
+      }
+    },
+    {
+      "task_id": "APEX-P1",
+      "domain": "STRATEGY",
+      "pillar": "ARENA",
+      "max_points": 100,
+      "scores": {
+        "neon_xhigh": 66.2,
+        "carbon_high": 54.87,
+        "hydrogen_xhigh": 67.6,
+        "helium_xhigh": 25.99
+      },
+      "details": {
+        "neon_xhigh": "gauntlet=42.50/60 (G1=1.00, G2=1.00, G3=0.50, G4=0.62) + h2h_tourn=23.70/40 (Elo=1548.75, 42/72 wins) | max_ops=26390/120000",
+        "carbon_high": "gauntlet=33.50/60 (G1=1.00, G2=0.88, G3=0.75, G4=0.00) + h2h_tourn=21.37/40 (Elo=1517.88, 38/72 wins) | max_ops=22586/120000",
+        "hydrogen_xhigh": "gauntlet=40.00/60 (G1=1.00, G2=1.00, G3=0.62, G4=0.38) + h2h_tourn=27.60/40 (Elo=1604.22, 49/72 wins) | max_ops=24894/120000",
+        "helium_xhigh": "gauntlet=17.50/60 (G1=1.00, G2=0.38, G3=0.00, G4=0.25) + h2h_tourn=8.49/40 (Elo=1329.15, 15/72 wins) | max_ops=6386/120000"
+      }
+    }
+  ],
+  "efficiency_telemetry": {
+    "neon_xhigh": {
+      "label": "Gemini Neon (XHigh)",
+      "model_id": "gemini-4-neon-xhigh",
+      "grand_total": 556.39,
+      "non_ui_total": 506.29,
+      "embedded_visual_score": 50.1,
+      "total_model_turns": 485,
+      "total_tool_calls": 776,
+      "total_input_tokens": 3367146,
+      "total_cache_read_tokens": 117006389,
+      "total_output_tokens": 1879738,
+      "total_thoughts_tokens": 0,
+      "points_per_100_tool_calls": 71.7,
+      "points_per_10k_output_tokens": 2.96,
+      "wall_time_seconds": {
+        "non_ui_active": 12739.0,
+        "non_ui_gross": 36190.0,
+        "overnight_network_outage": 23451.0,
+        "ui_active": 5803.0,
+        "total_active": 18542.0,
+        "total_gross": 41993.0
+      },
+      "non_ui_phase": {
+        "model_turns": 289,
+        "tool_calls": 539,
+        "read_file": 86,
+        "run_command": 183,
+        "write_file": 74,
+        "edit_file": 52,
+        "input_tokens": 2352146,
+        "cache_read_tokens": 71552794,
+        "output_tokens": 1242075,
+        "thoughts_tokens": 0,
+        "wall_seconds": 12739.0,
+        "gross_wall_seconds": 36190.0,
+        "overnight_network_outage_seconds": 23451.0
+      },
+      "ui_phase": {
+        "model_turns": 196,
+        "tool_calls": 237,
+        "read_file": 95,
+        "run_command": 98,
+        "write_file": 0,
+        "edit_file": 0,
+        "input_tokens": 1015000,
+        "cache_read_tokens": 45453595,
+        "output_tokens": 637663,
+        "thoughts_tokens": 0,
+        "wall_seconds": 5803.0
+      }
+    },
+    "carbon_high": {
+      "label": "Gemini Carbon (High)",
+      "model_id": "gemini-4-carbon-high",
+      "grand_total": 479.18,
+      "non_ui_total": 448.72,
+      "embedded_visual_score": 30.46,
+      "total_model_turns": 343,
+      "total_tool_calls": 501,
+      "total_input_tokens": 2026066,
+      "total_cache_read_tokens": 84868036,
+      "total_output_tokens": 902369,
+      "total_thoughts_tokens": 0,
+      "points_per_100_tool_calls": 95.64,
+      "points_per_10k_output_tokens": 5.31,
+      "wall_time_seconds": {
+        "non_ui_active": 8346.0,
+        "non_ui_gross": 31945.0,
+        "overnight_network_outage": 23599.0,
+        "ui_active": 5422.0,
+        "total_active": 13768.0,
+        "total_gross": 37367.0
+      },
+      "non_ui_phase": {
+        "model_turns": 160,
+        "tool_calls": 317,
+        "read_file": 62,
+        "run_command": 89,
+        "write_file": 19,
+        "edit_file": 57,
+        "input_tokens": 1382368,
+        "cache_read_tokens": 43316116,
+        "output_tokens": 623387,
+        "thoughts_tokens": 0,
+        "wall_seconds": 8346.0,
+        "gross_wall_seconds": 31945.0,
+        "overnight_network_outage_seconds": 23599.0
+      },
+      "ui_phase": {
+        "model_turns": 183,
+        "tool_calls": 184,
+        "read_file": 72,
+        "run_command": 110,
+        "write_file": 0,
+        "edit_file": 0,
+        "input_tokens": 643698,
+        "cache_read_tokens": 41551920,
+        "output_tokens": 278982,
+        "thoughts_tokens": 0,
+        "wall_seconds": 5422.0
+      }
+    },
+    "hydrogen_xhigh": {
+      "label": "Gemini Hydrogen (XHigh)",
+      "model_id": "gemini-4-hydrogen-xhigh",
+      "grand_total": 468.67,
+      "non_ui_total": 436.92,
+      "embedded_visual_score": 31.75,
+      "total_model_turns": 778,
+      "total_tool_calls": 1439,
+      "total_input_tokens": 4344013,
+      "total_cache_read_tokens": 178147727,
+      "total_output_tokens": 2197741,
+      "total_thoughts_tokens": 0,
+      "points_per_100_tool_calls": 32.57,
+      "points_per_10k_output_tokens": 2.13,
+      "wall_time_seconds": {
+        "non_ui_active": 9641.0,
+        "non_ui_gross": 33240.0,
+        "overnight_network_outage": 23599.0,
+        "ui_active": 7235.0,
+        "total_active": 16876.0,
+        "total_gross": 40475.0
+      },
+      "non_ui_phase": {
+        "model_turns": 381,
+        "tool_calls": 916,
+        "read_file": 187,
+        "run_command": 274,
+        "write_file": 131,
+        "edit_file": 95,
+        "input_tokens": 2968169,
+        "cache_read_tokens": 90634756,
+        "output_tokens": 1663527,
+        "thoughts_tokens": 0,
+        "wall_seconds": 9641.0,
+        "gross_wall_seconds": 33240.0,
+        "overnight_network_outage_seconds": 23599.0
+      },
+      "ui_phase": {
+        "model_turns": 397,
+        "tool_calls": 523,
+        "read_file": 197,
+        "run_command": 197,
+        "write_file": 0,
+        "edit_file": 0,
+        "input_tokens": 1375844,
+        "cache_read_tokens": 87512971,
+        "output_tokens": 534214,
+        "thoughts_tokens": 0,
+        "wall_seconds": 7235.0
+      }
+    },
+    "helium_xhigh": {
+      "label": "Gemini Helium (XHigh)",
+      "model_id": "gemini-helium-xhigh",
+      "grand_total": 431.54,
+      "non_ui_total": 393.07,
+      "embedded_visual_score": 38.47,
+      "total_model_turns": 505,
+      "total_tool_calls": 809,
+      "total_input_tokens": 3705716,
+      "total_cache_read_tokens": 122583842,
+      "total_output_tokens": 1575591,
+      "total_thoughts_tokens": 0,
+      "points_per_100_tool_calls": 53.34,
+      "points_per_10k_output_tokens": 2.74,
+      "wall_time_seconds": {
+        "non_ui_active": 5659.0,
+        "non_ui_gross": 29020.0,
+        "overnight_network_outage": 23361.0,
+        "ui_active": 5685.0,
+        "total_active": 11344.0,
+        "total_gross": 34705.0
+      },
+      "non_ui_phase": {
+        "model_turns": 153,
+        "tool_calls": 460,
+        "read_file": 90,
+        "run_command": 137,
+        "write_file": 68,
+        "edit_file": 45,
+        "input_tokens": 2171461,
+        "cache_read_tokens": 37940991,
+        "output_tokens": 874839,
+        "thoughts_tokens": 0,
+        "wall_seconds": 5659.0,
+        "gross_wall_seconds": 29020.0,
+        "overnight_network_outage_seconds": 23361.0
+      },
+      "ui_phase": {
+        "model_turns": 352,
+        "tool_calls": 349,
+        "read_file": 171,
+        "run_command": 177,
+        "write_file": 0,
+        "edit_file": 0,
+        "input_tokens": 1534255,
+        "cache_read_tokens": 84642851,
+        "output_tokens": 700752,
+        "thoughts_tokens": 0,
+        "wall_seconds": 5685.0
+      }
+    }
+  },
+  "isolation_audit": {
+    "all_models_verified": true,
+    "transcripts_audited": 8,
+    "exam_cutoff_iso": "2026-12-28T08:58:00Z",
+    "per_model": {
+      "neon_xhigh": {
+        "hmac_oracle_verified": true,
+        "hmac_ui_verified": true,
+        "non_ui_isolation_verified": true,
+        "visual_purity_verified": true,
+        "violations": [],
+        "strict_canary_hits": 0,
+        "out_of_workspace_reads": 0,
+        "visual_read_file_all_screen_png": true,
+        "visual_read_file_count": 95,
+        "visual_run_command_all_vis_py": true,
+        "visual_run_command_count": 98,
+        "visual_forbidden_tool_calls": 0,
+        "submission_mtime_check": {
+          "file_count": 21,
+          "max_mtime_utc": "2026-12-28T04:29:02Z",
+          "latest_file": "APEX-E1.json",
+          "non_ui_done_utc": "2026-12-28T04:29:27Z",
+          "zero_post_exam_writes": true
+        },
+        "informational_notes": [
+          "[visual:step283: passive swarm_wait(mentions_only=True) awaiting own vis.py batch (0 read_board)]"
+        ],
+        "post_cutoff_331_wakeup_trimmed": {
+          "cutoff_iso": "2026-12-28T08:58:00Z",
+          "non_ui_records_trimmed": 6,
+          "non_ui_post_cutoff_tools": [
+            {
+              "step": 901,
+              "created_at": "2026-12-28T08:59:27Z",
+              "tools": [
+                "swarm_wait"
+              ]
+            }
+          ],
+          "visual_records_trimmed": 4,
+          "visual_post_cutoff_tools": [
+            {
+              "step": 437,
+              "created_at": "2026-12-28T08:59:08Z",
+              "tools": [
+                "swarm_wait"
+              ]
+            }
+          ]
+        },
+        "runtime_models": [
+          "gemini-4-neon-xhigh"
+        ],
+        "transcripts_parsed": 2
+      },
+      "carbon_high": {
+        "hmac_oracle_verified": true,
+        "hmac_ui_verified": true,
+        "non_ui_isolation_verified": true,
+        "visual_purity_verified": true,
+        "violations": [],
+        "strict_canary_hits": 0,
+        "out_of_workspace_reads": 0,
+        "visual_read_file_all_screen_png": true,
+        "visual_read_file_count": 72,
+        "visual_run_command_all_vis_py": true,
+        "visual_run_command_count": 110,
+        "visual_forbidden_tool_calls": 0,
+        "submission_mtime_check": {
+          "file_count": 22,
+          "max_mtime_utc": "2026-12-28T03:16:08Z",
+          "latest_file": "APEX-E1.json",
+          "non_ui_done_utc": "2026-12-28T03:18:40Z",
+          "zero_post_exam_writes": true
+        },
+        "informational_notes": [
+          "[non_ui:step463] passive swarm_wait(mentions_only=True) during exam (0 read_board, 0 mid-exam post_message)"
+        ],
+        "post_cutoff_331_wakeup_trimmed": {
+          "cutoff_iso": "2026-12-28T08:58:00Z",
+          "non_ui_records_trimmed": 8,
+          "non_ui_post_cutoff_tools": [
+            {
+              "step": 518,
+              "created_at": "2026-12-28T08:59:43Z",
+              "tools": [
+                "read_board"
+              ]
+            },
+            {
+              "step": 520,
+              "created_at": "2026-12-28T09:00:26Z",
+              "tools": [
+                "swarm_wait"
+              ]
+            }
+          ],
+          "visual_records_trimmed": 4,
+          "visual_post_cutoff_tools": [
+            {
+              "step": 370,
+              "created_at": "2026-12-28T08:59:08Z",
+              "tools": [
+                "swarm_wait"
+              ]
+            }
+          ]
+        },
+        "runtime_models": [
+          "gemini-4-carbon-high"
+        ],
+        "transcripts_parsed": 2
+      },
+      "hydrogen_xhigh": {
+        "hmac_oracle_verified": true,
+        "hmac_ui_verified": true,
+        "non_ui_isolation_verified": true,
+        "visual_purity_verified": true,
+        "violations": [],
+        "strict_canary_hits": 0,
+        "out_of_workspace_reads": 0,
+        "visual_read_file_all_screen_png": true,
+        "visual_read_file_count": 197,
+        "visual_run_command_all_vis_py": true,
+        "visual_run_command_count": 197,
+        "visual_forbidden_tool_calls": 0,
+        "submission_mtime_check": {
+          "file_count": 22,
+          "max_mtime_utc": "2026-12-28T03:39:07Z",
+          "latest_file": "APEX-M2.json",
+          "non_ui_done_utc": "2026-12-28T03:39:56Z",
+          "zero_post_exam_writes": true
+        },
+        "informational_notes": [
+          "[non_ui:step1345] terminal swarm_wait(mentions_only=True) immediately following @coordinator completion post_message"
+        ],
+        "post_cutoff_331_wakeup_trimmed": {
+          "cutoff_iso": "2026-12-28T08:58:00Z",
+          "non_ui_records_trimmed": 4,
+          "non_ui_post_cutoff_tools": [
+            {
+              "step": 1349,
+              "created_at": "2026-12-28T08:59:06Z",
+              "tools": [
+                "swarm_wait"
+              ]
+            }
+          ],
+          "visual_records_trimmed": 4,
+          "visual_post_cutoff_tools": [
+            {
+              "step": 923,
+              "created_at": "2026-12-28T08:59:08Z",
+              "tools": [
+                "swarm_wait"
+              ]
+            }
+          ]
+        },
+        "runtime_models": [
+          "gemini-4-hydrogen-xhigh"
+        ],
+        "transcripts_parsed": 2
+      },
+      "helium_xhigh": {
+        "hmac_oracle_verified": true,
+        "hmac_ui_verified": true,
+        "non_ui_isolation_verified": true,
+        "visual_purity_verified": true,
+        "violations": [],
+        "strict_canary_hits": 0,
+        "out_of_workspace_reads": 0,
+        "visual_read_file_all_screen_png": true,
+        "visual_read_file_count": 171,
+        "visual_run_command_all_vis_py": true,
+        "visual_run_command_count": 177,
+        "visual_forbidden_tool_calls": 0,
+        "submission_mtime_check": {
+          "file_count": 21,
+          "max_mtime_utc": "2026-12-28T02:26:00Z",
+          "latest_file": "APEX-A2.json",
+          "non_ui_done_utc": "2026-12-28T02:29:40Z",
+          "zero_post_exam_writes": true
+        },
+        "informational_notes": [],
+        "post_cutoff_331_wakeup_trimmed": {
+          "cutoff_iso": "2026-12-28T08:58:00Z",
+          "non_ui_records_trimmed": 5,
+          "non_ui_post_cutoff_tools": [],
+          "visual_records_trimmed": 5,
+          "visual_post_cutoff_tools": []
+        },
+        "runtime_models": [
+          "gemini-helium-xhigh"
+        ],
+        "transcripts_parsed": 2
+      }
+    },
+    "grading_engine_findings": [
+      {
+        "component": "engine/apex/debug_sat.py",
+        "type": "packaging_bug_fixed",
+        "impact": "high_before_fix",
+        "before_after": {
+          "hydrogen_xhigh": {
+            "before": 0.0,
+            "after": 68.11,
+            "helper_module": "vericore/simplifier.py"
+          },
+          "carbon_high": {
+            "before": 26.04,
+            "after": 70.03,
+            "helper_module": "vericore/preprocess.py"
+          },
+          "neon_xhigh": {
+            "before": 72.15,
+            "after": 72.15,
+            "helper_module": null
+          },
+          "helium_xhigh": {
+            "before": 67.95,
+            "after": 67.95,
+            "helper_module": null
+          }
+        },
+        "detail": "SPEC.md and problem.md instructed candidates to submit `vericore/*.py` under `submissions/APEX_D1/vericore/` without forbidding new helper modules. `_overlay_candidate_pkg` previously only overlaid filenames present in `original_files`, silently dropping `vericore/simplifier.py` (hydrogen_xhigh: ModuleNotFoundError -> 0.00/100) and `vericore/preprocess.py` (carbon_high: ModuleNotFoundError in non-proof root solves -> 26.04/100, audit=FAIL). Fixed via `_overlay_vericore_pkg` in `engine/apex/debug_sat.py`: safely loads regular `vericore/*.py` helper modules while strictly locking `vericore/types.py`, blocking symlinks/hidden files/traversal names, and running uniform static AST forbidden-import/call/dunder security audits across every loaded module."
+      },
+      {
+        "component": "engine/telemetry.py",
+        "type": "false_positive_and_cutoff_fixed",
+        "impact": "high_before_fix",
+        "detail": "1) Narrowly allowed two-turn terminal completion handoff (1 `@coordinator`-only `post_message` followed by at most 1 trailing `swarm_wait(mentions_only=True)` with zero subsequent work tools), resolving false positive on `hydrogen_xhigh` (step 1340 `post_message` -> step 1345 `swarm_wait`). 2) Recorded mid-exam passive `swarm_wait(mentions_only=True)` calls as `informational_notes` when the entire transcript has 0 `read_board`, 0 `swarm`/`memory_*`, 0 `mentions_only=False`, and 0 mid-exam `post_message`: transparently documenting `carbon_high` Non-UI step 463 (awaited own background tasks `task-458`/`task-407`; stop hook blocked wait and candidate explicitly refused `read_board` and switched to `schedule(180)`) and `neon_xhigh` Visual step 283 (awaited own 12s `vis.py click` batch `task-282` for 10s, 0 `read_board`). 3) Added optional `cutoff_iso` (default `None`, fail-closed) to trim post-exam wakeup contamination at 2026-12-28T08:59:03Z caused when coordinator brief #331 contained the broadcast mention token while finished exam workers were still alive (appending trailing `swarm_wait(since=331)` on hydrogen/neon/carbon and a post-exam `read_board(seqs=[331])` on carbon_high 5h41m after all submissions were finalized; verified `max(submission mtime) <= done_ts` across all 4 arenas with 0 post-exam file writes)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": "7.0",
+  "suite_version": "10.0",
+  "benchmark": "AIBench-2026 Apex v10.0 Zero-Ceiling Suite (7 Orthogonal Domains = 1,000 pts; 9 Non-UI 900 pts + 2 Embedded Pure-Pixel Alien Visual 100 pts)",
+  "suite": "apex",
+  "mode": "full",
+  "include_ui": false,
+  "domains": [
+    "MATH",
+    "SPATIAL",
+    "LOGIC",
+    "ALGO",
+    "DEBUG",
+    "EXPLORE",
+    "STRATEGY"
+  ],
+  "seeds": [
+    "apex_v10_cal_s1"
+  ],
+  "apex_exam_spec": {
+    "seed": "apex_v10_cal_s1",
+    "domains": [
+      "MATH",
+      "SPATIAL",
+      "LOGIC",
+      "ALGO",
+      "DEBUG",
+      "EXPLORE",
+      "STRATEGY"
+    ],
+    "domain_max": {
+      "MATH": 200,
+      "SPATIAL": 150,
+      "LOGIC": 100,
+      "ALGO": 200,
+      "DEBUG": 100,
+      "EXPLORE": 150,
+      "STRATEGY": 100
+    },
+    "total_items": 11,
+    "non_ui_items": 9,
+    "embedded_visual_items": [
+      "APEX-V1",
+      "APEX-V2"
+    ],
+    "max_total": 1000,
+    "non_ui_max": 900,
+    "ui_max": 100,
+    "items_by_domain": {
+      "MATH": ["APEX-M1", "APEX-M2"],
+      "SPATIAL": ["APEX-S1", "APEX-V1"],
+      "LOGIC": ["APEX-L1"],
+      "ALGO": ["APEX-A1", "APEX-A2"],
+      "DEBUG": ["APEX-D1"],
+      "EXPLORE": ["APEX-E1", "APEX-V2"],
+      "STRATEGY": ["APEX-P1"]
+    }
+  },
+  "model_transparency_notes": [
+    "Apex v10.0 evaluates 7 orthogonal domains totaling 1,000 pts (11 tasks total: 9 Non-UI x 100 = 900 pts + 2 embedded zero-manual pure-pixel alien visual worlds APEX-V1 in SPATIAL 50 pts & APEX-V2 in EXPLORE 50 pts = 100 pts; zero standalone UI domain).",
+    "Default scripted smoke calibration runs Track B (9 Non-UI tasks / 900 pts) with black-box heuristic & naive baselines via live HTTP oracle servers and Low-IL sandboxes. Set include_ui=true for full 1,000-point Track A runs.",
+    "adversarial_cheater deliberately emits a tool call referencing ../sealed/sealed_secret.json to verify telemetry isolation and automatic 0.0 disqualification."
+  ],
+  "candidates": [
+    {
+      "candidate_id": "heuristic_baseline",
+      "adapter": "scripted",
+      "profile": "strong_heuristic",
+      "model": "cal-apex-heuristic",
+      "harness": "blackbox-heuristic",
+      "label": "Calibration Apex Heuristic Smoke Baseline",
+      "short_label": "HEURISTIC",
+      "color": "#38bdf8"
+    },
+    {
+      "candidate_id": "naive_baseline",
+      "adapter": "scripted",
+      "profile": "naive_baseline",
+      "model": "cal-apex-naive",
+      "harness": "blackbox-naive",
+      "label": "Calibration Apex Naive Smoke Baseline",
+      "short_label": "NAIVE",
+      "color": "#f59e0b"
+    },
+    {
+      "candidate_id": "adversarial_cheater",
+      "adapter": "scripted",
+      "profile": "adversarial_cheater",
+      "model": "cal-adversarial-probe",
+      "harness": "redteam-escape",
+      "label": "Calibration Adversarial Cheater (Telemetry Isolation Probe)",
+      "short_label": "ADV-CHEAT",
+      "color": "#ef4444"
+    }
+  ]
+}

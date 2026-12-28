@@ -1,0 +1,67 @@
+{
+  "schema_version": "7.0",
+  "suite_version": "10.0",
+  "benchmark": "AIBench-2026 Apex v10.0 External CLI Agent Matrix Template",
+  "suite": "apex",
+  "mode": "full",
+  "include_ui": false,
+  "domains": [
+    "MATH",
+    "SPATIAL",
+    "LOGIC",
+    "ALGO",
+    "DEBUG",
+    "EXPLORE",
+    "STRATEGY"
+  ],
+  "seeds": [
+    "apex_v10_seed_1",
+    "apex_v10_seed_2",
+    "apex_v10_seed_3"
+  ],
+  "model_transparency_notes": [
+    "CommandAdapter executes at Low-IL by default, injects safe env vars only (AIBENCH_WORKSPACE, AIBENCH_ORACLE_URL, AIBENCH_ORACLE_TOKEN, AIBENCH_BRIEF, AIBENCH_PROMPT_FILE, AIBENCH_DOMAINS, AIBENCH_CLI_HOME), and never forwards sealed secrets.",
+    "Placeholders supported in list[str] 'command': {workspace}, {brief_path}, {prompt_file}, {oracle_url}, {oracle_token}, {ui_url}, {domains}, {prompt} (prefer {prompt_file} to avoid OS argv limits)."
+  ],
+  "candidates": [
+    {
+      "candidate_id": "custom_python_cli_agent",
+      "adapter": "command",
+      "model": "custom-agent-v1",
+      "harness": "custom-cli",
+      "short_label": "CUSTOM-CLI",
+      "command": [
+        "python",
+        "-B",
+        "path/to/your_agent_runner.py",
+        "--workspace",
+        "{workspace}",
+        "--brief",
+        "{brief_path}",
+        "--oracle-url",
+        "{oracle_url}",
+        "--domains",
+        "{domains}"
+      ],
+      "transcript_glob": "**/transcript*.jsonl",
+      "timeout_sec": 1200
+    },
+    {
+      "candidate_id": "external_coding_cli_example",
+      "adapter": "command",
+      "model": "external-cli-model",
+      "harness": "external-cli-harness",
+      "short_label": "EXT-CLI",
+      "command": [
+        "your-coding-cli",
+        "--cwd",
+        "{workspace}",
+        "--prompt-file",
+        "{prompt_file}"
+      ],
+      "transcript_glob": "**/*.jsonl",
+      "timeout_sec": 1200,
+      "pass_env": []
+    }
+  ]
+}
